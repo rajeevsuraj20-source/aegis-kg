@@ -1,0 +1,43 @@
+# Hand audit of extraction precision.
+# 30 claims drawn with random.seed(7); random.sample(kb["claims"], 30) from the build
+# of 2026-12-16. Each was judged against its evidence quote and the source file.
+# Claims are matched on (subject, predicate, seg_id) because claim ids change
+# between builds; component_tests.py reports any entry that no longer exists.
+seed: 7
+verdicts:
+  - {claim_id: C0166, subject: SW-3.1, predicate: related_documents, seg_id: "REVHIST#002", verdict: correct}
+  - {claim_id: C0078, subject: A18, predicate: alarm_possible_cause, seg_id: "ALARMS#005", verdict: correct}
+  - {claim_id: C0203, subject: "PLC-03:POWER-SUPPLY", predicate: related_to, seg_id: "DWG-E02#003", verdict: correct,
+     note: "part_of PLC-03 is an interpretation of the label 'PLC-03 24VDC POWER SUPPLY'; logged as such"}
+  - {claim_id: C0334, subject: HPU, predicate: startup_precondition, seg_id: "TRAINING#014", verdict: correct}
+  - {claim_id: C0025, subject: "PROC-4.7", predicate: procedure_step, seg_id: "MM#009", verdict: correct}
+  - {claim_id: C0038, subject: HPU, predicate: normal_operating_pressure, seg_id: "LEGACY#018", verdict: correct,
+     note: "correctly marked superseded, scope 3.0-3.1"}
+  - {claim_id: C0275, subject: "CFG:startup_interlocks.estop_required_state", predicate: config_value, seg_id: "CONFIG#007", verdict: correct}
+  - {claim_id: C0049, subject: PS-04A, predicate: interchangeable_with, seg_id: "ECN-1042#009", verdict: correct,
+     note: "first audit pass found a spurious 'sw >= 3.2' scope inherited from the ECN; fixed (UNSCOPED predicates) before this verdict"}
+  - {claim_id: C0188, subject: SW-3.3, predicate: change_summary, seg_id: "REVHIST#005", verdict: correct, note: "status planned"}
+  - {claim_id: C0299, subject: "CFG:sensors.sensor_ps40_note", predicate: config_value, seg_id: "CONFIG#015", verdict: correct}
+  - {claim_id: C0030, subject: HPU, predicate: startup_precondition, seg_id: "MM#016", verdict: partially_correct,
+     note: "MM says 'do not OPERATE the unit with the panel removed'; filing it as a START precondition is a slight widening; subject 'the unit' = HPU is inferred (flagged in data)"}
+  - {claim_id: C0260, subject: PS-04A, predicate: calibration_record, seg_id: "CALREC#010", verdict: correct}
+  - {claim_id: C0110, subject: PS-40, predicate: name, seg_id: "REGISTER#005", verdict: correct}
+  - {claim_id: C0020, subject: PLC-03, predicate: reset_permitted_condition, seg_id: "MM#007", verdict: correct}
+  - {claim_id: C0045, subject: "DOC:ECN-1042", predicate: doc_field, seg_id: "ECN-1042#005", verdict: correct}
+  - {claim_id: C0223, subject: TB-7, predicate: connects_to, seg_id: "DWG-W03#012", verdict: correct}
+  - {claim_id: C0215, subject: TB-7, predicate: related_to, seg_id: "DWG-E02#017", verdict: correct,
+     note: "from the rotated low-contrast label; needs both the rotation-aware OCR and the XDCR alias"}
+  - {claim_id: C0036, subject: HPU, predicate: startup_precondition, seg_id: "LEGACY#014", verdict: correct, note: superseded}
+  - {claim_id: C0124, subject: A17, predicate: register_note, seg_id: "REGISTER#007", verdict: correct}
+  - {claim_id: C0047, subject: "DOC:ECN-1042", predicate: doc_field, seg_id: "ECN-1042#007", verdict: correct}
+  - {claim_id: C0283, subject: HPU, predicate: startup_precondition, seg_id: "CONFIG#009", verdict: correct,
+     note: "via curated config_key_map"}
+  - {claim_id: C0218, subject: J-14, predicate: related_to, seg_id: "DWG-W03#009", verdict: correct}
+  - {claim_id: C0031, subject: HPU, predicate: function, seg_id: "LEGACY#007", verdict: correct, note: superseded}
+  - {claim_id: C0290, subject: "CFG:sensors.sensor_ps04a_alarm_high_bar", predicate: config_value, seg_id: "CONFIG#012", verdict: correct}
+  - {claim_id: C0064, subject: "DOC:ECN-1058", predicate: doc_field, seg_id: "ECN-1058#007", verdict: correct}
+  - {claim_id: C0115, subject: PS-40, predicate: not_same_as, seg_id: "REGISTER#005", verdict: correct}
+  - {claim_id: C0323, subject: HPU, predicate: field_observation, seg_id: "FIELDNOTES#003", verdict: correct, note: unverified}
+  - {claim_id: C0322, subject: "CFG:revision_applicability.sensor_ps04_legacy_threshold_bar.applies_before_firmware", predicate: config_value, seg_id: "CONFIG#028", verdict: correct}
+  - {claim_id: C0032, subject: IV-21, predicate: function, seg_id: "LEGACY#008", verdict: correct, note: superseded}
+  - {claim_id: C0296, subject: "CFG:sensors.sensor_ps40_zone", predicate: config_value, seg_id: "CONFIG#014", verdict: correct}

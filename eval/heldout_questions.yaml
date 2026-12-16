@@ -1,0 +1,78 @@
+# Held-out paraphrase / transfer questions.
+# Written BEFORE the query engine was implemented, to check that intent routing
+# and handlers generalise beyond the 23 official questions. Scored with the same
+# harness; reported separately in out/eval_report.md.
+questions:
+  - id: H1
+    question: Where is PS-40 located according to the component register?
+    category: lookup
+    expected_status: [answered]
+    must_include: ["Coolant Loop", "Skid B"]
+    must_cite: [REGISTER]
+  - id: H2
+    question: What does alarm A18 indicate, and what are its possible causes?
+    category: lookup
+    expected_status: [answered]
+    must_include: ["220 bar", "Relief valve fault", "Setpoint misconfiguration"]
+    must_cite: [ALARMS]
+  - id: H3
+    question: Is P04A the same as PS-04A?
+    category: alias
+    expected_status: [answered]
+    must_include: ["Yes"]
+    must_cite: [REGISTER]
+  - id: H4
+    question: Is the Hydraulic Power Pack the same as the HPU?
+    category: alias
+    expected_status: [answered]
+    must_include: ["Yes"]
+    must_cite: [REGISTER]
+  - id: H5
+    question: Which alarm is triggered when hydraulic pressure goes above 220 bar?
+    category: lookup
+    expected_status: [answered]
+    must_include: ["A18"]
+    must_cite: [ALARMS]
+  - id: H6
+    question: What was the normal discharge pressure on software revision 3.1?
+    category: version
+    expected_status: [answered, answered_with_caveats]
+    must_include: ["180 bar"]
+    must_not_include: ["200 bar applies to revision 3.1"]
+    must_cite: [OM]
+  - id: H7
+    question: What is the MTBF of PS-04A?
+    category: unanswerable
+    expected_status: [not_found]
+    must_include: []
+    must_cite: []
+  - id: H8
+    question: Who approved ECN-1042?
+    category: unanswerable
+    expected_status: [not_found]
+    must_include: ["Released"]
+    must_cite: [ECN-1042]
+  - id: H9
+    question: What does alarm A05 indicate?
+    category: unanswerable
+    expected_status: [not_found]
+    must_include: ["AEG-AL-701"]
+    must_cite: [ALARMS]
+  - id: H10
+    question: Which components connect directly to IV-21 according to the hydraulic schematic?
+    category: diagram
+    expected_status: [answered, answered_with_caveats]
+    must_include: ["PLC-03", "Press Circuit"]
+    must_cite: [DWG-H01]
+  - id: H11
+    question: What does sensor_ps04a_alarm_low_bar in the configuration export correspond to?
+    category: mapping
+    expected_status: [answered]
+    must_include: ["A17", "150"]
+    must_cite: [CONFIG]
+  - id: H12
+    question: When is it safe to reset the controller?
+    category: lookup
+    expected_status: [answered, answered_with_caveats]
+    must_include: ["50 bar"]
+    must_cite: [OM]

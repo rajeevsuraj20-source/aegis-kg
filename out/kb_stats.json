@@ -1,0 +1,64 @@
+{
+  "segments": 313,
+  "entities": 85,
+  "claims": 336,
+  "conflicts": 5,
+  "claims_by_rule_family": {
+    "TAB": 23,
+    "REP": 12,
+    "PRE": 10,
+    "PRS": 17,
+    "ALM": 21,
+    "RST": 6,
+    "DOC": 25,
+    "REG": 55,
+    "REV": 28,
+    "DWG": 34,
+    "HMI": 25,
+    "CAL": 8,
+    "CFG": 60,
+    "FLD": 6,
+    "TRN": 6
+  },
+  "claims_by_status": {
+    "current": 219,
+    "superseded": 11,
+    "planned": 3,
+    "observed": 95,
+    "historical": 1,
+    "explicitly_unspecified": 1,
+    "unverified": 6
+  },
+  "claims_by_trust_tier": {
+    "1": 27,
+    "2": 189,
+    "3": 97,
+    "4": 6,
+    "5": 11,
+    "6": 6
+  },
+  "conflicts_by_kind": {
+    "version_scoped": 1,
+    "low_trust_disagreement": 1,
+    "scope_ambiguity": 1,
+    "stale_cross_reference": 2
+  },
+  "entities_by_type": {
+    "component": 22,
+    "alarm": 3,
+    "document": 21,
+    "software_revision": 5,
+    "condition": 1,
+    "procedure": 1,
+    "concept": 4,
+    "config_key": 28
+  },
+  "alias_decisions": {
+    "defined": 12,
+    "same_as": 115,
+    "new_entity": 7,
+    "part_of": 4
+  },
+  "claims_from_ocr": 46,
+  "grounding_failures": 0
+}

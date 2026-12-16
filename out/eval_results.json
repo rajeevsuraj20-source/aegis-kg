@@ -1,0 +1,2171 @@
+{
+  "official": {
+    "overall": {
+      "n": 23,
+      "pass_rate": 1.0,
+      "status_accuracy": 1.0,
+      "fact_recall": 1.0,
+      "cite_recall": 1.0,
+      "cite_precision": 1.0,
+      "forbidden_hits": 0,
+      "grounded_rate": 1.0,
+      "mean_confidence": 0.914,
+      "abstention_precision": 1.0,
+      "abstention_recall": 1.0,
+      "false_abstentions": 0
+    },
+    "by_category": {
+      "cross_document": {
+        "n": 1,
+        "pass_rate": 1.0,
+        "status_accuracy": 1.0,
+        "fact_recall": 1.0,
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "forbidden_hits": 0,
+        "grounded_rate": 1.0,
+        "mean_confidence": 0.6,
+        "abstention_precision": null,
+        "abstention_recall": null,
+        "false_abstentions": 0
+      },
+      "diagram": {
+        "n": 1,
+        "pass_rate": 1.0,
+        "status_accuracy": 1.0,
+        "fact_recall": 1.0,
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "forbidden_hits": 0,
+        "grounded_rate": 1.0,
+        "mean_confidence": 0.855,
+        "abstention_precision": null,
+        "abstention_recall": null,
+        "false_abstentions": 0
+      },
+      "entity_resolution": {
+        "n": 4,
+        "pass_rate": 1.0,
+        "status_accuracy": 1.0,
+        "fact_recall": 1.0,
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "forbidden_hits": 0,
+        "grounded_rate": 1.0,
+        "mean_confidence": 0.98,
+        "abstention_precision": null,
+        "abstention_recall": null,
+        "false_abstentions": 0
+      },
+      "lookup": {
+        "n": 2,
+        "pass_rate": 1.0,
+        "status_accuracy": 1.0,
+        "fact_recall": 1.0,
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "forbidden_hits": 0,
+        "grounded_rate": 1.0,
+        "mean_confidence": 0.95,
+        "abstention_precision": null,
+        "abstention_recall": null,
+        "false_abstentions": 0
+      },
+      "procedure": {
+        "n": 3,
+        "pass_rate": 1.0,
+        "status_accuracy": 1.0,
+        "fact_recall": 1.0,
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "forbidden_hits": 0,
+        "grounded_rate": 1.0,
+        "mean_confidence": 0.96,
+        "abstention_precision": null,
+        "abstention_recall": null,
+        "false_abstentions": 0
+      },
+      "provenance": {
+        "n": 1,
+        "pass_rate": 1.0,
+        "status_accuracy": 1.0,
+        "fact_recall": 1.0,
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "forbidden_hits": 0,
+        "grounded_rate": 1.0,
+        "mean_confidence": 0.99,
+        "abstention_precision": null,
+        "abstention_recall": null,
+        "false_abstentions": 0
+      },
+      "table": {
+        "n": 2,
+        "pass_rate": 1.0,
+        "status_accuracy": 1.0,
+        "fact_recall": 1.0,
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "forbidden_hits": 0,
+        "grounded_rate": 1.0,
+        "mean_confidence": 0.99,
+        "abstention_precision": null,
+        "abstention_recall": null,
+        "false_abstentions": 0
+      },
+      "unanswerable": {
+        "n": 5,
+        "pass_rate": 1.0,
+        "status_accuracy": 1.0,
+        "fact_recall": 1.0,
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "forbidden_hits": 0,
+        "grounded_rate": 1.0,
+        "mean_confidence": 0.84,
+        "abstention_precision": 1.0,
+        "abstention_recall": 1.0,
+        "false_abstentions": 0
+      },
+      "version_conflict": {
+        "n": 4,
+        "pass_rate": 1.0,
+        "status_accuracy": 1.0,
+        "fact_recall": 1.0,
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "forbidden_hits": 0,
+        "grounded_rate": 1.0,
+        "mean_confidence": 0.922,
+        "abstention_precision": null,
+        "abstention_recall": null,
+        "false_abstentions": 0
+      }
+    },
+    "calibration": {
+      "high (>=0.85)": {
+        "n": 21,
+        "pass_rate": 1.0
+      },
+      "medium (0.6-0.85)": {
+        "n": 2,
+        "pass_rate": 1.0
+      }
+    },
+    "latency_ms_mean": 1.9,
+    "rows": [
+      {
+        "id": "Q1",
+        "category": "procedure",
+        "question": "What must be true before starting the Hydraulic Power Unit?",
+        "intent": "preconditions",
+        "status": "answered",
+        "expected_status": [
+          "answered"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "CONFIG",
+          "LEGACY",
+          "MM",
+          "OM",
+          "REGISTER",
+          "TRAINING"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.99,
+        "n_evidence": 15,
+        "n_conflicts": 0,
+        "n_unknowns": 0,
+        "pass": true,
+        "answer": "Before starting the Hydraulic Power Unit (HPU), all of the following must be true: (1) Hydraulic fluid level is within the normal band on the sight glass [1]; corroborated by training slides, configuration export [2][3]. (2) Isolation valve IV-21 is OPEN [4]; corroborated by Component Register, training slides, configuration export [5][6][7]. (3) The emergency stop circuit is RESET [8]; corroborated by training slides, configuration export [9][10]. (4) The maintenance access panel is installed (from a WARNING: never start the HPU with the panel removed) [11]; corroborated by Maintenance Manual, training slides, configuration export [12][13][14]. The superseded v1 manual lists the same checks [15]. The configuration export enforces these four as firmware startup interlocks on the exporting unit, and the training slide repeats them as a memory aid only."
+      },
+      {
+        "id": "Q2",
+        "category": "version_conflict",
+        "question": "What is the current normal operating pressure for the HPU, and under what conditions does that apply?",
+        "intent": "pressure",
+        "status": "answered_with_caveats",
+        "expected_status": [
+          "answered",
+          "answered_with_caveats"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "CALREC",
+          "ECN-1042",
+          "FIELDNOTES",
+          "OM",
+          "REVHIST"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.9,
+        "n_evidence": 10,
+        "n_conflicts": 3,
+        "n_unknowns": 2,
+        "pass": true,
+        "answer": "The current normal HPU discharge pressure is 200 bar [1][2][3]. It applies to units running software revision 3.2 or later, with the pressure reported by sensor PS-04A [4][5][6]. Units still on software revisions before 3.2 keep the earlier 180 bar setpoint measured by the original PS-04 [1]; the Operator Manual warns not to compare a 3.2+ unit against the 180 bar figure [7]. This is a version difference, not a contradiction. The change from 180 to 200 bar was introduced by ECN-1042 [8][9]. Unverified discrepancy: undated field notes report about 175 bar on Line 4 [10]. The engineer used an uncalibrated gauge and did not check the software revision, so this does not override the controlled value. Caveat: ECN-1042 also says the higher setpoint benefits 'Series-7 units manufactured after 2024' [1]; no document says whether that is an extra condition beyond the software revision."
+      },
+      {
+        "id": "Q3",
+        "category": "table",
+        "question": "What does alarm A17 indicate, and what are its possible causes?",
+        "intent": "alarm_info",
+        "status": "answered",
+        "expected_status": [
+          "answered"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "ALARMS",
+          "CONFIG",
+          "ECN-1058",
+          "REGISTER"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.99,
+        "n_evidence": 8,
+        "n_conflicts": 0,
+        "n_unknowns": 0,
+        "pass": true,
+        "answer": "Alarm A17 (Hydraulic Pressure Low) indicates: hydraulic pressure below 150 bar [1][2], shown with a RED panel indication [3]. The configuration export uses the same limit [4]. Possible causes: (1) IV-21 closed or partially closed; (2) Low hydraulic fluid; (3) Pressure sensor signal invalid [5][6][7]. Per ECN-1058 the condition is evaluated against whichever pressure sensor is active: PS-04 (software revisions before 3.2) / PS-04A (software revision 3.2 and later) [8]."
+      },
+      {
+        "id": "Q4",
+        "category": "entity_resolution",
+        "question": "Is PS-04 the same component as PS-04A?",
+        "intent": "identity",
+        "status": "answered",
+        "expected_status": [
+          "answered"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "ECN-1042",
+          "OM",
+          "REGISTER"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.99,
+        "n_evidence": 9,
+        "n_conflicts": 0,
+        "n_unknowns": 0,
+        "pass": true,
+        "answer": "No. PS-04 and PS-04A are different components. PS-04 was superseded by PS-04A effective software revision 3.2 (ECN-1042) [1][2][3][4]. ECN-1042 states the newer part is not a form-fit-function replacement for the older one, and needs controller firmware 3.2 or later [5][6][7]. They occupy the same position (HPU discharge line) [8][9], so they are successive parts for one role, not one part."
+      },
+      {
+        "id": "Q5",
+        "category": "provenance",
+        "question": "Which document introduced the change from PS-04 to PS-04A?",
+        "intent": "introduced_by",
+        "status": "answered",
+        "expected_status": [
+          "answered"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "CALREC",
+          "ECN-1042",
+          "OM",
+          "REGISTER",
+          "REVHIST"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.99,
+        "n_evidence": 9,
+        "n_conflicts": 0,
+        "n_unknowns": 0,
+        "pass": true,
+        "answer": "ECN-1042 introduced it: 'Pressure Sensor Replacement (PS-04 → PS-04A) and Operating Pressure Update', effective Software Revision 3.2 [1][2][3][4]. The Operator Manual, Component Register, Software/Hardware Revision History, Appendix C - Sensor Calibration Record (scanned, uncontrolled copy) refer back to the same change [5][6][7][8]. The component register also records PS-04A as 'Installed per ECN-1042' [9]."
+      },
+      {
+        "id": "Q6",
+        "category": "diagram",
+        "question": "Which components connect directly to the HCS controller, according to the hydraulic schematic?",
+        "intent": "connectivity",
+        "status": "answered_with_caveats",
+        "expected_status": [
+          "answered",
+          "answered_with_caveats"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "DWG-H01"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.855,
+        "n_evidence": 3,
+        "n_conflicts": 0,
+        "n_unknowns": 1,
+        "pass": true,
+        "answer": "According to the Hydraulic Schematic (AEG-DWG-H01), 3 components are joined to PLC-03 (HCS Controller) by a direct line: PS-04A (Pressure Sensor 04A), IV-21 (Isolation Valve 21) via purple lines (control/signal connections to PLC-03) [1][2]. HPU (Hydraulic Power Unit) is also joined by a grey line, which the legend defines as 'hydraulic fluid path' [3]. Legend classes this as a hydraulic fluid path, but one end is the controller, which has no fluid connection elsewhere in the package. Reported as a direct connection of uncertain type. (Connectivity was read from the drawing's vector lines and their colours, not from text.)"
+      },
+      {
+        "id": "Q7",
+        "category": "procedure",
+        "question": "What action is required if alarm A17 persists for more than 10 seconds?",
+        "intent": "persistence",
+        "status": "answered",
+        "expected_status": [
+          "answered"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "ALARMS",
+          "CONFIG",
+          "MM"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.99,
+        "n_evidence": 12,
+        "n_conflicts": 0,
+        "n_unknowns": 0,
+        "pass": true,
+        "answer": "If A17 persists for more than 10 seconds, execute Shutdown Procedure 4.7 before investigating further [1]. Shutdown Procedure 4.7: close IV-21 → confirm pressure decay → set POWER selector to OFF → tag out per site lockout/tagout procedure → proceed to Section 6 (Troubleshooting) [2][3][4][5][6]. The same 10 s rule appears in the Alarm Reference, configuration export [7][8][9]. Do not try to clear a persistent A17 by silencing the alarm alone [10]. A transient A17 that clears on its own during a valve transition does not require the procedure [11][12]."
+      },
+      {
+        "id": "Q8",
+        "category": "procedure",
+        "question": "Under what circumstances must the controller not be reset?",
+        "intent": "reset",
+        "status": "answered_with_caveats",
+        "expected_status": [
+          "answered",
+          "answered_with_caveats"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "CONFIG",
+          "MM",
+          "OM"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.9,
+        "n_evidence": 8,
+        "n_conflicts": 0,
+        "n_unknowns": 1,
+        "pass": true,
+        "answer": "The PLC-03 (HCS Controller) must not be reset while hydraulic pressure is above 50 bar [1][2]. Reset is only permitted when the active pressure sensor (PS-04 before revision 3.2, PS-04A from 3.2) reads below 50 bar [3]. Reason: resetting under pressure re-initialises the valve driver outputs and can cause an uncommanded transition of isolation valve IV-21 [4][5]. Bleed pressure below 50 bar first, using the manual bleed procedure in Section 8 [6]. The firmware enforces the same limit: the configuration export blocks reset above 50 bar [7]. Section 8 itself is not in the package [8]."
+      },
+      {
+        "id": "Q9",
+        "category": "version_conflict",
+        "question": "What was the operating pressure threshold before software revision 3.2, and what changed it?",
+        "intent": "history",
+        "status": "answered",
+        "expected_status": [
+          "answered",
+          "answered_with_caveats"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "CONFIG",
+          "ECN-1042",
+          "OM",
+          "REVHIST"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.99,
+        "n_evidence": 7,
+        "n_conflicts": 0,
+        "n_unknowns": 0,
+        "pass": true,
+        "answer": "Before software revision 3.2, the normal HPU discharge pressure (operating setpoint) was 180 bar, measured by the original PS-04 sensor [1][2][3][4]. (The configuration export names this value a 'threshold' — sensor_ps04_legacy_threshold_bar — but it is the operating setpoint, not an alarm limit [4].) It was changed to 200 bar by Engineering Change Notice ECN-1042, effective software revision 3.2, together with the replacement of PS-04 by PS-04A [5][6]; the revision history records the same change for 3.2 [7]. ECN-1042 calls the higher setpoint a deliberate process change (faster press cycle), not a calibration artefact."
+      },
+      {
+        "id": "Q10",
+        "category": "table",
+        "question": "Which alarm is associated with a pressure sensor reading below 150 bar?",
+        "intent": "reverse_threshold",
+        "status": "answered",
+        "expected_status": [
+          "answered"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "ALARMS",
+          "CONFIG",
+          "ECN-1058"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.99,
+        "n_evidence": 3,
+        "n_conflicts": 0,
+        "n_unknowns": 0,
+        "pass": true,
+        "answer": "Alarm A17 (Hydraulic Pressure Low): its condition is hydraulic pressure below 150 bar [1]; the configuration export holds the same limit [2]. The reading is taken from the active sensor (PS-04 before revision 3.2, PS-04A from 3.2) [3]."
+      },
+      {
+        "id": "Q11",
+        "category": "lookup",
+        "question": "According to the component register, what is the location of the isolation valve IV-21?",
+        "intent": "attribute",
+        "status": "answered",
+        "expected_status": [
+          "answered"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "REGISTER"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.95,
+        "n_evidence": 1,
+        "n_conflicts": 0,
+        "n_unknowns": 0,
+        "pass": true,
+        "answer": "According to the component register, IV-21 (Isolation Valve 21) is located at: Hydraulic Module [1]."
+      },
+      {
+        "id": "Q12",
+        "category": "cross_document",
+        "question": "Does the training slide deck introduce any component or alarm not found in the manuals?",
+        "intent": "doc_diff",
+        "status": "answered",
+        "expected_status": [
+          "answered"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "TRAINING"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.6,
+        "n_evidence": 3,
+        "n_conflicts": 0,
+        "n_unknowns": 0,
+        "pass": true,
+        "answer": "Yes. Compared with the manuals (Operator Manual, Maintenance Manual and the superseded v1 Operator Manual), the training slide excerpt (slides 4-6) mentions 2 component(s) that none of them mention: 'main reservoir' [1] — it does appear in Hydraulic Schematic, so it is new to the manuals but not to the package. 'Auxiliary Reservoir' [1] — it does appear in Hydraulic Schematic, so it is new to the manuals but not to the package. The deck itself flags this: “Auxiliary Reservoir” is a Line 4/5-specific configuration detail and is not covered in the standard Operator Manual. [2] It also uses informal names that the manuals do not: 'hydraulic pack' (= HPU); the slide says this is the same unit [3]. It introduces no alarms: no alarm code appears in the deck."
+      },
+      {
+        "id": "Q13",
+        "category": "entity_resolution",
+        "question": "What sensor ID appears on the diagnostics screenshot, and does it match a known component",
+        "intent": "screenshot_id",
+        "status": "answered",
+        "expected_status": [
+          "answered"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "HMI-DIAG",
+          "REGISTER"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.99,
+        "n_evidence": 11,
+        "n_conflicts": 0,
+        "n_unknowns": 0,
+        "pass": true,
+        "answer": "The HMI Diagnostics screen shows the tag 'P.S.04-A' [1]. Yes, it matches a known component: removing punctuation gives 'PS04A', which is PS-04A (Pressure Sensor 04A) in the component register, where 'PS04A' is listed as an alias [2][3]. The screen notes that it shows the tag as printed on the physical unit label [4], which explains the unusual punctuation. The other readings on that screen fit PS-04A: Signal Type 4-20 mA, Scaled Value 200.3 bar, Firmware Rev. 3.2.1 [5][6][7]. It is not PS-04 (Superseded, HPU discharge line) and not PS-40 (Active, Coolant Loop, Skid B) [8][9][10][11]."
+      },
+      {
+        "id": "Q14",
+        "category": "lookup",
+        "question": "Per the revision history, when did software revision 3.2 take effect, and what changed alongside it?",
+        "intent": "revision_info",
+        "status": "answered",
+        "expected_status": [
+          "answered"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "REVHIST"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.95,
+        "n_evidence": 9,
+        "n_conflicts": 2,
+        "n_unknowns": 0,
+        "pass": true,
+        "answer": "Per the revision history, software revision 3.2 took effect with its release on 2025-09-30 (the history's 'Release Date' column) [1]. Changes recorded alongside it: Pressure sensor PS-04 replaced by PS-04A. Normal HPU discharge pressure setpoint changed from 180 bar to 200 bar. See ECN-1042. [2][3][4] Related documents: ECN-1042, AEG-OM-700 Rev 3, AEG-MM-700 Rev 2, AEG-CR-700 Rev 2 [5][6][7][8]. Note: the package already holds later revisions of the manuals than the ones listed here (Operator Manual Rev 4, Maintenance Manual Rev 3), so this list is out of date, not contradictory. The next entry, 3.2.1 (2025-11-18), is a documentation correction [9]."
+      },
+      {
+        "id": "Q15",
+        "category": "entity_resolution",
+        "question": "What does sensor_ps04a_threshold_bar in the configuration export correspond to in the operator manual's terminology?",
+        "intent": "config_mapping",
+        "status": "answered",
+        "expected_status": [
+          "answered"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "CONFIG",
+          "OM"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.99,
+        "n_evidence": 4,
+        "n_conflicts": 0,
+        "n_unknowns": 1,
+        "pass": true,
+        "answer": "sensor_ps04a_threshold_bar (value 200) [1] corresponds to: normal HPU discharge pressure / operating pressure setpoint (Operator Manual section 5) [1]. The documentation states the same value [2][3]. Why this mapping: Value 200 equals the Operator Manual's normal discharge pressure for revision 3.2+ as measured by PS-04A; revision_applicability.sensor_ps04a_threshold_bar applies from firmware 3.2, exactly like the manual. It is NOT an alarm threshold: the alarm limits are separate keys (sensor_ps04a_alarm_low_bar = 150 = A17, sensor_ps04a_alarm_high_bar = 220 = A18). \"threshold\" here means the setpoint the reading is compared against (Glossary: Setpoint). The export ties it to firmware 3.2 and later [4]."
+      },
+      {
+        "id": "Q16",
+        "category": "version_conflict",
+        "question": "Does the 200 bar threshold apply to all Aegis HCS units, or only some?",
+        "intent": "applicability",
+        "status": "answered_with_caveats",
+        "expected_status": [
+          "answered",
+          "answered_with_caveats"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "ECN-1042",
+          "OM"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.9,
+        "n_evidence": 4,
+        "n_conflicts": 2,
+        "n_unknowns": 2,
+        "pass": true,
+        "answer": "Only some. The 200 bar value is the normal operating pressure for units on software revision 3.2 and later, with sensor PS-04A [1][2][3]. Units on revisions before 3.2 stay at 180 bar with PS-04 [3], and ECN-1042 says PS-04 remains installed and supported on those units [4]. ECN-1042 adds a second, unexplained qualifier: the higher setpoint is for 'Series-7 units manufactured after 2024' [3]. The package does not say whether that is a separate condition, so the answer is: revision 3.2+ units, and possibly only those manufactured after 2024."
+      },
+      {
+        "id": "Q17",
+        "category": "entity_resolution",
+        "question": "Is PS-04 the same as PS-40?",
+        "intent": "identity",
+        "status": "answered",
+        "expected_status": [
+          "answered"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "REGISTER"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.95,
+        "n_evidence": 3,
+        "n_conflicts": 0,
+        "n_unknowns": 0,
+        "pass": true,
+        "answer": "No. PS-04 and PS-40 are different components. The sources say explicitly that they are unrelated [1]. PS-04 is at 'HPU discharge line' and PS-40 at 'Coolant Loop, Skid B' [2][3]. Note: the two IDs differ only by the order of their characters, so the resolver never merges them by fuzzy matching."
+      },
+      {
+        "id": "Q18",
+        "category": "version_conflict",
+        "question": "What was the pressure limit before revision 3.2?",
+        "intent": "history",
+        "status": "answered_with_caveats",
+        "expected_status": [
+          "answered",
+          "answered_with_caveats"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "ALARMS",
+          "CONFIG",
+          "ECN-1042",
+          "ECN-1058",
+          "OM",
+          "REVHIST"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.9,
+        "n_evidence": 11,
+        "n_conflicts": 0,
+        "n_unknowns": 1,
+        "pass": true,
+        "answer": "'Pressure limit' is ambiguous here. Read as the normal operating setpoint, it was 180 bar before software revision 3.2 [1][2][3][4]. It was changed to 200 bar by Engineering Change Notice ECN-1042, effective software revision 3.2, together with the replacement of PS-04 by PS-04A [5][6]; the revision history records the same change for 3.2 [7]. Read as the alarm limits, the package does not say what they were before revision 3.2: it gives only the current limits (A17 < 150 bar, A18 > 220 bar) [8][9], and states only that ECN-1058 did not change them [10][11]."
+      },
+      {
+        "id": "Q19",
+        "category": "unanswerable",
+        "question": "What is the maximum continuous operating temperature of PS-04A?",
+        "intent": "attribute",
+        "status": "not_found",
+        "expected_status": [
+          "not_found"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "REGISTER"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.9,
+        "n_evidence": 2,
+        "n_conflicts": 0,
+        "n_unknowns": 1,
+        "pass": true,
+        "answer": "The package does not state the max operating temperature of PS-04A (Pressure Sensor 04A). I checked 29 extracted facts about PS-04A and the 34 passages that mention it; none gives this value. (The out-of-scope safety data sheet mentions related terms for the hydraulic fluid, not for PS-04A; it is excluded by design.) PS-04A itself is a known component [1][2]."
+      },
+      {
+        "id": "Q20",
+        "category": "unanswerable",
+        "question": "What is the calibration interval for the electrical system diagram's voltage sensor?",
+        "intent": "attribute",
+        "status": "false_premise",
+        "expected_status": [
+          "false_premise",
+          "not_found"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "CALREC",
+          "DWG-E02"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.9,
+        "n_evidence": 8,
+        "n_conflicts": 0,
+        "n_unknowns": 1,
+        "pass": true,
+        "answer": "The question assumes something the package does not contain: the Electrical Schematic (AEG-DWG-E02) shows no voltage sensor. Its components are: Q1 (Main Disconnect); T1 (Control Transformer); PLC-03 24VDC POWER SUPPLY; PLC-03 I/O RACK; KA1 (E-Stop Safety Relay Ka1); SENSOR LOOP POWER 24VDC; IV-21 VALVE DRIVER [1][2][3][4][5][6][7]. No calibration interval is given for any component in the package either; the only related statement is that none is specified for PS-04A on its calibration record [8]."
+      },
+      {
+        "id": "Q21",
+        "category": "unanswerable",
+        "question": "Who approved engineering bulletin ECN-1058?",
+        "intent": "approver",
+        "status": "not_found",
+        "expected_status": [
+          "not_found"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "ECN-1058"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.9,
+        "n_evidence": 5,
+        "n_conflicts": 0,
+        "n_unknowns": 1,
+        "pass": true,
+        "answer": "Not stated. ECN-1058 records only ECN Number (ECN-1058), Title (Alarm A17 Threshold Reference Correction), Effective (Immediately upon publication), References (ECN-1042), Status (Released) [1][2][3][4][5]; it names no approver, signatory or author. 'Status: Released' shows that it was approved, not who approved it."
+      },
+      {
+        "id": "Q22",
+        "category": "unanswerable",
+        "question": "What is the mean time between failures for the isolation valve IV-21?",
+        "intent": "attribute",
+        "status": "not_found",
+        "expected_status": [
+          "not_found"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "REGISTER"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.9,
+        "n_evidence": 2,
+        "n_conflicts": 0,
+        "n_unknowns": 1,
+        "pass": true,
+        "answer": "The package does not state the mean time between failures (MTBF) of IV-21 (Isolation Valve 21). I checked 11 extracted facts about IV-21 and the 22 passages that mention it; none gives this value. IV-21 itself is a known component [1][2]."
+      },
+      {
+        "id": "Q23",
+        "category": "unanswerable",
+        "question": "Is the Aegis Series-7 HCS compatible with a 3-phase 400V supply?",
+        "intent": "compatibility",
+        "status": "not_determinable",
+        "expected_status": [
+          "not_determinable",
+          "not_found"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "DWG-E02",
+          "REGISTER"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.6,
+        "n_evidence": 3,
+        "n_conflicts": 0,
+        "n_unknowns": 1,
+        "pass": true,
+        "answer": "This cannot be determined from the package. No document states the supply voltage range, phase count, or compatibility with a 400 V supply. The only supply figures are on the electrical side: Q1 (Main Disconnect): 480V (incoming disconnect) [1]; T1 (Control Transformer): 480:120V (control power) [2][3]. A 480 V incoming supply does not imply anything about 400 V operation, so no inference is made."
+      }
+    ]
+  },
+  "heldout": {
+    "overall": {
+      "n": 12,
+      "pass_rate": 1.0,
+      "status_accuracy": 1.0,
+      "fact_recall": 1.0,
+      "cite_recall": 1.0,
+      "cite_precision": 0.614,
+      "forbidden_hits": 0,
+      "grounded_rate": 1.0,
+      "mean_confidence": 0.943,
+      "abstention_precision": 1.0,
+      "abstention_recall": 1.0,
+      "false_abstentions": 0
+    },
+    "by_category": {
+      "alias": {
+        "n": 2,
+        "pass_rate": 1.0,
+        "status_accuracy": 1.0,
+        "fact_recall": 1.0,
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "forbidden_hits": 0,
+        "grounded_rate": 1.0,
+        "mean_confidence": 0.95,
+        "abstention_precision": null,
+        "abstention_recall": null,
+        "false_abstentions": 0
+      },
+      "diagram": {
+        "n": 1,
+        "pass_rate": 1.0,
+        "status_accuracy": 1.0,
+        "fact_recall": 1.0,
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "forbidden_hits": 0,
+        "grounded_rate": 1.0,
+        "mean_confidence": 0.95,
+        "abstention_precision": null,
+        "abstention_recall": null,
+        "false_abstentions": 0
+      },
+      "lookup": {
+        "n": 4,
+        "pass_rate": 1.0,
+        "status_accuracy": 1.0,
+        "fact_recall": 1.0,
+        "cite_recall": 1.0,
+        "cite_precision": 0.416,
+        "forbidden_hits": 0,
+        "grounded_rate": 1.0,
+        "mean_confidence": 0.968,
+        "abstention_precision": null,
+        "abstention_recall": null,
+        "false_abstentions": 0
+      },
+      "mapping": {
+        "n": 1,
+        "pass_rate": 1.0,
+        "status_accuracy": 1.0,
+        "fact_recall": 1.0,
+        "cite_recall": 1.0,
+        "cite_precision": 0.5,
+        "forbidden_hits": 0,
+        "grounded_rate": 1.0,
+        "mean_confidence": 0.99,
+        "abstention_precision": null,
+        "abstention_recall": null,
+        "false_abstentions": 0
+      },
+      "unanswerable": {
+        "n": 3,
+        "pass_rate": 1.0,
+        "status_accuracy": 1.0,
+        "fact_recall": 1.0,
+        "cite_recall": 1.0,
+        "cite_precision": 0.667,
+        "forbidden_hits": 0,
+        "grounded_rate": 1.0,
+        "mean_confidence": 0.9,
+        "abstention_precision": 1.0,
+        "abstention_recall": 1.0,
+        "false_abstentions": 0
+      },
+      "version": {
+        "n": 1,
+        "pass_rate": 1.0,
+        "status_accuracy": 1.0,
+        "fact_recall": 1.0,
+        "cite_recall": 1.0,
+        "cite_precision": 0.2,
+        "forbidden_hits": 0,
+        "grounded_rate": 1.0,
+        "mean_confidence": 0.9,
+        "abstention_precision": null,
+        "abstention_recall": null,
+        "false_abstentions": 0
+      }
+    },
+    "calibration": {
+      "high (>=0.85)": {
+        "n": 12,
+        "pass_rate": 1.0
+      }
+    },
+    "latency_ms_mean": 1.0,
+    "rows": [
+      {
+        "id": "H1",
+        "category": "lookup",
+        "question": "Where is PS-40 located according to the component register?",
+        "intent": "attribute",
+        "status": "answered",
+        "expected_status": [
+          "answered"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 0.5,
+        "cited_docs": [
+          "CONFIG",
+          "REGISTER"
+        ],
+        "uncited_required": [],
+        "extra_cited": [
+          "CONFIG"
+        ],
+        "grounded": true,
+        "confidence": 0.99,
+        "n_evidence": 2,
+        "n_conflicts": 0,
+        "n_unknowns": 0,
+        "pass": true,
+        "answer": "According to the component register, PS-40 (Pressure Sensor 40) is located at: Coolant Loop, Skid B [1]. Other sources agree: coolant_loop [2]."
+      },
+      {
+        "id": "H2",
+        "category": "lookup",
+        "question": "What does alarm A18 indicate, and what are its possible causes?",
+        "intent": "alarm_info",
+        "status": "answered",
+        "expected_status": [
+          "answered"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 0.333,
+        "cited_docs": [
+          "ALARMS",
+          "CONFIG",
+          "REGISTER"
+        ],
+        "uncited_required": [],
+        "extra_cited": [
+          "CONFIG",
+          "REGISTER"
+        ],
+        "grounded": true,
+        "confidence": 0.99,
+        "n_evidence": 6,
+        "n_conflicts": 0,
+        "n_unknowns": 0,
+        "pass": true,
+        "answer": "Alarm A18 (Hydraulic Pressure High) indicates: hydraulic pressure above 220 bar [1][2], shown with an AMBER panel indication [3]. The configuration export uses the same limit [4]. Possible causes: (1) Relief valve fault; (2) Setpoint misconfiguration [5][6]."
+      },
+      {
+        "id": "H3",
+        "category": "alias",
+        "question": "Is P04A the same as PS-04A?",
+        "intent": "identity",
+        "status": "answered",
+        "expected_status": [
+          "answered"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "REGISTER"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.95,
+        "n_evidence": 1,
+        "n_conflicts": 0,
+        "n_unknowns": 0,
+        "pass": true,
+        "answer": "Yes. Both resolve to PS-04A (Pressure Sensor 04A). 'P04A' is recorded as an alias (Listed in Component Register 'Known Aliases') [1]."
+      },
+      {
+        "id": "H4",
+        "category": "alias",
+        "question": "Is the Hydraulic Power Pack the same as the HPU?",
+        "intent": "identity",
+        "status": "answered",
+        "expected_status": [
+          "answered"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "REGISTER"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.95,
+        "n_evidence": 1,
+        "n_conflicts": 0,
+        "n_unknowns": 0,
+        "pass": true,
+        "answer": "Yes. Both resolve to HPU (Hydraulic Power Unit). 'Hydraulic Power Pack' is recorded as an alias (Listed in Component Register 'Known Aliases') [1]."
+      },
+      {
+        "id": "H5",
+        "category": "lookup",
+        "question": "Which alarm is triggered when hydraulic pressure goes above 220 bar?",
+        "intent": "reverse_threshold",
+        "status": "answered",
+        "expected_status": [
+          "answered"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 0.5,
+        "cited_docs": [
+          "ALARMS",
+          "CONFIG"
+        ],
+        "uncited_required": [],
+        "extra_cited": [
+          "CONFIG"
+        ],
+        "grounded": true,
+        "confidence": 0.99,
+        "n_evidence": 2,
+        "n_conflicts": 0,
+        "n_unknowns": 0,
+        "pass": true,
+        "answer": "Alarm A18: its condition is hydraulic pressure above 220 bar [1]; the configuration export holds the same limit [2]."
+      },
+      {
+        "id": "H6",
+        "category": "version",
+        "question": "What was the normal discharge pressure on software revision 3.1?",
+        "intent": "pressure",
+        "status": "answered_with_caveats",
+        "expected_status": [
+          "answered",
+          "answered_with_caveats"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 0.2,
+        "cited_docs": [
+          "CONFIG",
+          "ECN-1042",
+          "FIELDNOTES",
+          "OM",
+          "REVHIST"
+        ],
+        "uncited_required": [],
+        "extra_cited": [
+          "CONFIG",
+          "ECN-1042",
+          "FIELDNOTES",
+          "REVHIST"
+        ],
+        "grounded": true,
+        "confidence": 0.9,
+        "n_evidence": 5,
+        "n_conflicts": 2,
+        "n_unknowns": 1,
+        "pass": true,
+        "answer": "On software revision 3.1 the normal HPU discharge pressure is 180 bar [1][2][3][4], because that revision falls in the range 'software revisions before 3.2, measured by PS-04'. For comparison, for software revision 3.2 and later, measured by PS-04A it is 200 bar [1]. Unverified discrepancy: undated field notes report about 175 bar on Line 4 [5]. The engineer used an uncalibrated gauge and did not check the software revision, so this does not override the controlled value. Caveat: ECN-1042 also says the higher setpoint benefits 'Series-7 units manufactured after 2024' [1]; no document says whether that is an extra condition beyond the software revision."
+      },
+      {
+        "id": "H7",
+        "category": "unanswerable",
+        "question": "What is the MTBF of PS-04A?",
+        "intent": "attribute",
+        "status": "not_found",
+        "expected_status": [
+          "not_found"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 0.0,
+        "cited_docs": [
+          "REGISTER"
+        ],
+        "uncited_required": [],
+        "extra_cited": [
+          "REGISTER"
+        ],
+        "grounded": true,
+        "confidence": 0.9,
+        "n_evidence": 2,
+        "n_conflicts": 0,
+        "n_unknowns": 1,
+        "pass": true,
+        "answer": "The package does not state the mean time between failures (MTBF) of PS-04A (Pressure Sensor 04A). I checked 29 extracted facts about PS-04A and the 34 passages that mention it; none gives this value. PS-04A itself is a known component [1][2]."
+      },
+      {
+        "id": "H8",
+        "category": "unanswerable",
+        "question": "Who approved ECN-1042?",
+        "intent": "approver",
+        "status": "not_found",
+        "expected_status": [
+          "not_found"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "ECN-1042"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.9,
+        "n_evidence": 5,
+        "n_conflicts": 0,
+        "n_unknowns": 1,
+        "pass": true,
+        "answer": "Not stated. ECN-1042 records only ECN Number (ECN-1042), Title (Pressure Sensor Replacement (PS-04 → PS-04A) and Operating Pressure Update), Effective (Software Revision 3.2), Affected Assembly (Hydraulic Power Unit (HPU)), Status (Released) [1][2][3][4][5]; it names no approver, signatory or author. 'Status: Released' shows that it was approved, not who approved it."
+      },
+      {
+        "id": "H9",
+        "category": "unanswerable",
+        "question": "What does alarm A05 indicate?",
+        "intent": "alarm_info",
+        "status": "not_found",
+        "expected_status": [
+          "not_found"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "ALARMS"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.9,
+        "n_evidence": 1,
+        "n_conflicts": 0,
+        "n_unknowns": 1,
+        "pass": true,
+        "answer": "Alarm A05 is not described in this package. The Alarm Reference says alarms A01–A16 are documented in the companion Electrical Alarm Reference, AEG-AL-701, which is not part of this package [1]."
+      },
+      {
+        "id": "H10",
+        "category": "diagram",
+        "question": "Which components connect directly to IV-21 according to the hydraulic schematic?",
+        "intent": "connectivity",
+        "status": "answered",
+        "expected_status": [
+          "answered",
+          "answered_with_caveats"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "DWG-H01"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.95,
+        "n_evidence": 3,
+        "n_conflicts": 0,
+        "n_unknowns": 0,
+        "pass": true,
+        "answer": "According to the Hydraulic Schematic (AEG-DWG-H01), 3 components are joined to IV-21 (Isolation Valve 21) by a direct line: PLC-03 (HCS Controller) via purple line (control/signal connections to PLC-03) [1]. HPU (Hydraulic Power Unit), Press Circuit via grey lines (hydraulic fluid path) [2][3]. (Connectivity was read from the drawing's vector lines and their colours, not from text.)"
+      },
+      {
+        "id": "H11",
+        "category": "mapping",
+        "question": "What does sensor_ps04a_alarm_low_bar in the configuration export correspond to?",
+        "intent": "config_mapping",
+        "status": "answered",
+        "expected_status": [
+          "answered"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 0.5,
+        "cited_docs": [
+          "ALARMS",
+          "CONFIG"
+        ],
+        "uncited_required": [],
+        "extra_cited": [
+          "ALARMS"
+        ],
+        "grounded": true,
+        "confidence": 0.99,
+        "n_evidence": 2,
+        "n_conflicts": 0,
+        "n_unknowns": 1,
+        "pass": true,
+        "answer": "sensor_ps04a_alarm_low_bar (value 150) [1] corresponds to: Alarm A17 (Hydraulic Pressure Low) condition: pressure below 150 bar [1]. The documentation states the same value [2]. Why this mapping: Matches the A17 row of the Alarm Reference (below 150 bar)."
+      },
+      {
+        "id": "H12",
+        "category": "lookup",
+        "question": "When is it safe to reset the controller?",
+        "intent": "reset",
+        "status": "answered_with_caveats",
+        "expected_status": [
+          "answered",
+          "answered_with_caveats"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 0.333,
+        "cited_docs": [
+          "CONFIG",
+          "MM",
+          "OM"
+        ],
+        "uncited_required": [],
+        "extra_cited": [
+          "CONFIG",
+          "MM"
+        ],
+        "grounded": true,
+        "confidence": 0.9,
+        "n_evidence": 8,
+        "n_conflicts": 0,
+        "n_unknowns": 1,
+        "pass": true,
+        "answer": "The PLC-03 (HCS Controller) must not be reset while hydraulic pressure is above 50 bar [1][2]. Reset is only permitted when the active pressure sensor (PS-04 before revision 3.2, PS-04A from 3.2) reads below 50 bar [3]. Reason: resetting under pressure re-initialises the valve driver outputs and can cause an uncommanded transition of isolation valve IV-21 [4][5]. Bleed pressure below 50 bar first, using the manual bleed procedure in Section 8 [6]. The firmware enforces the same limit: the configuration export blocks reset above 50 bar [7]. Section 8 itself is not in the package [8]."
+      }
+    ]
+  },
+  "dev_probes": {
+    "overall": {
+      "n": 12,
+      "pass_rate": 1.0,
+      "status_accuracy": 1.0,
+      "fact_recall": 1.0,
+      "cite_recall": 1.0,
+      "cite_precision": 1.0,
+      "forbidden_hits": 0,
+      "grounded_rate": 1.0,
+      "mean_confidence": 0.888,
+      "abstention_precision": 1.0,
+      "abstention_recall": 1.0,
+      "false_abstentions": 0
+    },
+    "by_category": {
+      "alias": {
+        "n": 2,
+        "pass_rate": 1.0,
+        "status_accuracy": 1.0,
+        "fact_recall": 1.0,
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "forbidden_hits": 0,
+        "grounded_rate": 1.0,
+        "mean_confidence": 0.97,
+        "abstention_precision": null,
+        "abstention_recall": null,
+        "false_abstentions": 0
+      },
+      "lookup": {
+        "n": 5,
+        "pass_rate": 1.0,
+        "status_accuracy": 1.0,
+        "fact_recall": 1.0,
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "forbidden_hits": 0,
+        "grounded_rate": 1.0,
+        "mean_confidence": 0.928,
+        "abstention_precision": null,
+        "abstention_recall": null,
+        "false_abstentions": 0
+      },
+      "noise": {
+        "n": 1,
+        "pass_rate": 1.0,
+        "status_accuracy": 1.0,
+        "fact_recall": 1.0,
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "forbidden_hits": 0,
+        "grounded_rate": 1.0,
+        "mean_confidence": 0.6,
+        "abstention_precision": 1.0,
+        "abstention_recall": 1.0,
+        "false_abstentions": 0
+      },
+      "summary": {
+        "n": 1,
+        "pass_rate": 1.0,
+        "status_accuracy": 1.0,
+        "fact_recall": 1.0,
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "forbidden_hits": 0,
+        "grounded_rate": 1.0,
+        "mean_confidence": 0.99,
+        "abstention_precision": null,
+        "abstention_recall": null,
+        "false_abstentions": 0
+      },
+      "unanswerable": {
+        "n": 2,
+        "pass_rate": 1.0,
+        "status_accuracy": 1.0,
+        "fact_recall": 1.0,
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "forbidden_hits": 0,
+        "grounded_rate": 1.0,
+        "mean_confidence": 0.75,
+        "abstention_precision": 1.0,
+        "abstention_recall": 1.0,
+        "false_abstentions": 0
+      },
+      "version": {
+        "n": 1,
+        "pass_rate": 1.0,
+        "status_accuracy": 1.0,
+        "fact_recall": 1.0,
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "forbidden_hits": 0,
+        "grounded_rate": 1.0,
+        "mean_confidence": 0.99,
+        "abstention_precision": null,
+        "abstention_recall": null,
+        "false_abstentions": 0
+      }
+    },
+    "calibration": {
+      "high (>=0.85)": {
+        "n": 9,
+        "pass_rate": 1.0
+      },
+      "medium (0.6-0.85)": {
+        "n": 3,
+        "pass_rate": 1.0
+      }
+    },
+    "latency_ms_mean": 1.2,
+    "rows": [
+      {
+        "id": "D1",
+        "category": "summary",
+        "question": "What is PS-04A?",
+        "intent": "entity_summary",
+        "status": "answered",
+        "expected_status": [
+          "answered"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "ECN-1042",
+          "OM",
+          "REGISTER"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.99,
+        "n_evidence": 7,
+        "n_conflicts": 0,
+        "n_unknowns": 0,
+        "pass": true,
+        "answer": "PS-04A is Pressure Sensor 04A [1]. Function: Reports HPU discharge pressure to PLC-03 [2]. Register: location HPU discharge line, status Active [3][4]. Introduced by: ECN-1042 [5]. Requires firmware: >= 3.2 [6]. It replaced PS-04 [7]."
+      },
+      {
+        "id": "D2",
+        "category": "lookup",
+        "question": "What happens if pressure exceeds 220 bar?",
+        "intent": "reverse_threshold",
+        "status": "answered",
+        "expected_status": [
+          "answered"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "ALARMS",
+          "CONFIG"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.99,
+        "n_evidence": 3,
+        "n_conflicts": 0,
+        "n_unknowns": 0,
+        "pass": true,
+        "answer": "Alarm A18: its condition is hydraulic pressure above 220 bar [1]; the configuration export holds the same limit [2]. Required action for A18: Stop the HPU. Do not restart until pressure relief is verified. [3]."
+      },
+      {
+        "id": "D3",
+        "category": "lookup",
+        "question": "Who calibrated PS-04A?",
+        "intent": "attribute",
+        "status": "answered",
+        "expected_status": [
+          "answered"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "CALREC"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.756,
+        "n_evidence": 1,
+        "n_conflicts": 0,
+        "n_unknowns": 0,
+        "pass": true,
+        "answer": "Per the Appendix C - Sensor Calibration Record (scanned, uncontrolled copy) (OCR of a scanned, uncontrolled copy): Technician: R. Okafor [1]."
+      },
+      {
+        "id": "D4",
+        "category": "lookup",
+        "question": "When was PS-04A last calibrated?",
+        "intent": "attribute",
+        "status": "answered",
+        "expected_status": [
+          "answered"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "CALREC",
+          "HMI-DIAG"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.955,
+        "n_evidence": 2,
+        "n_conflicts": 0,
+        "n_unknowns": 0,
+        "pass": true,
+        "answer": "Per the Appendix C - Sensor Calibration Record (scanned, uncontrolled copy) (OCR of a scanned, uncontrolled copy): Calibration Date: 2026-01-09 [1]. The HMI diagnostics screen shows the same last-calibrated date [2]."
+      },
+      {
+        "id": "D5",
+        "category": "noise",
+        "question": "What is the flash point of the hydraulic fluid?",
+        "intent": "fallback",
+        "status": "out_of_scope",
+        "expected_status": [
+          "out_of_scope"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.6,
+        "n_evidence": 0,
+        "n_conflicts": 0,
+        "n_unknowns": 1,
+        "pass": true,
+        "answer": "Only the Safety Data Sheet - HydroFluid-32 (HF32-SDS-06) addresses this, and that document is classified as out of scope for this system (it describes the fluid, not the HCS), so it is not used for answers. For reference, its closest passage is: “Suitable extinguishing media: CO2, dry chemical, foam. Flash point (Cleveland Open Cup): approximately 210°C.” (seg SDS#013)."
+      },
+      {
+        "id": "D6",
+        "category": "alias",
+        "question": "Is TB-7 the same as PS-04A?",
+        "intent": "identity",
+        "status": "answered",
+        "expected_status": [
+          "answered"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "DWG-E02",
+          "REGISTER"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.99,
+        "n_evidence": 4,
+        "n_conflicts": 0,
+        "n_unknowns": 0,
+        "pass": true,
+        "answer": "No. TB-7 and PS-04A are different components. TB-7 is at 'Control Cabinet 1' and PS-04A at 'HPU discharge line' [1][2]. They are related but not identical: corresponds to the PS-04A signal loop [3][4]."
+      },
+      {
+        "id": "D7",
+        "category": "alias",
+        "question": "What does the wiring diagram call PS-04A?",
+        "intent": "naming",
+        "status": "answered",
+        "expected_status": [
+          "answered"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "DWG-W03"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.95,
+        "n_evidence": 2,
+        "n_conflicts": 0,
+        "n_unknowns": 0,
+        "pass": true,
+        "answer": "The Instrumentation Wiring Diagram labels it 'PRESSURE XDCR (field device)' [1]. Why that is PS-04A: AEG-DWG-W03 deliberately avoids register IDs. Its own note says the field device at Connector J-14 / Terminal Block TB-7 \"is the HPU discharge pressure transducer described elsewhere as PS-04A\", and the Component Register row for TB-7 says it \"corresponds to the PS-04A signal loop\". Two independent sources, same conclusion. The drawing's own note confirms it [2]."
+      },
+      {
+        "id": "D8",
+        "category": "version",
+        "question": "Is PS-04A compatible with firmware 3.1?",
+        "intent": "compatibility",
+        "status": "answered",
+        "expected_status": [
+          "answered"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "ECN-1042",
+          "REGISTER"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.99,
+        "n_evidence": 3,
+        "n_conflicts": 0,
+        "n_unknowns": 0,
+        "pass": true,
+        "answer": "No. PS-04A requires controller firmware 3.2 or later [1][2]; 3.1 is below that. On firmware before 3.2 the earlier sensor remains the supported part [3]."
+      },
+      {
+        "id": "D9",
+        "category": "lookup",
+        "question": "What is A19?",
+        "intent": "alarm_info",
+        "status": "answered",
+        "expected_status": [
+          "answered"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "ALARMS",
+          "REGISTER"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.99,
+        "n_evidence": 5,
+        "n_conflicts": 0,
+        "n_unknowns": 0,
+        "pass": true,
+        "answer": "Alarm A19 (Pressure Sensor Signal Invalid) indicates: pressure sensor signal invalid [1][2], shown with a RED panel indication [3]. Possible causes: (1) Sensor wiring fault; (2) Sensor drift beyond tolerance (see ECN-1042) [4][5]."
+      },
+      {
+        "id": "D10",
+        "category": "unanswerable",
+        "question": "What is the weather in Kochi?",
+        "intent": "fallback",
+        "status": "not_found",
+        "expected_status": [
+          "not_found"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.6,
+        "n_evidence": 0,
+        "n_conflicts": 0,
+        "n_unknowns": 1,
+        "pass": true,
+        "answer": "The package never mentions 'weather', 'kochi', so it says nothing about that for the system."
+      },
+      {
+        "id": "D11",
+        "category": "unanswerable",
+        "question": "How long is the warranty on the HPU?",
+        "intent": "fallback",
+        "status": "not_found",
+        "expected_status": [
+          "not_found"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.9,
+        "n_evidence": 0,
+        "n_conflicts": 0,
+        "n_unknowns": 1,
+        "pass": true,
+        "answer": "The package never mentions 'long', 'warranty', so it says nothing about that for HPU (Hydraulic Power Unit)."
+      },
+      {
+        "id": "D12",
+        "category": "lookup",
+        "question": "Where is the HPU located?",
+        "intent": "attribute",
+        "status": "answered",
+        "expected_status": [
+          "answered"
+        ],
+        "status_ok": true,
+        "fact_recall": 1.0,
+        "missing_facts": [],
+        "forbidden_hit": [],
+        "cite_recall": 1.0,
+        "cite_precision": 1.0,
+        "cited_docs": [
+          "REGISTER"
+        ],
+        "uncited_required": [],
+        "extra_cited": [],
+        "grounded": true,
+        "confidence": 0.95,
+        "n_evidence": 1,
+        "n_conflicts": 0,
+        "n_unknowns": 0,
+        "pass": true,
+        "answer": "According to the component register, HPU (Hydraulic Power Unit) is located at: Skid A, Bay 2 [1]."
+      }
+    ]
+  },
+  "components": {
+    "ocr_scan": {
+      "no_deskew": {
+        "angle_deg": 0.0,
+        "cer": 0.002,
+        "id_PS-04A_exact": 4,
+        "expected_PS-04A": 4
+      },
+      "deskew": {
+        "angle_deg": 1.7,
+        "cer": 0.001,
+        "id_PS-04A_exact": 4,
+        "expected_PS-04A": 4
+      }
+    },
+    "hmi_fields": {
+      "kv_accuracy": 1.0,
+      "kv_total": 14,
+      "alarm_rows_raw_ocr_exact": "1/4",
+      "alarm_rows_after_id_repair": "4/4",
+      "home_pressure_200_read": true
+    },
+    "alarm_table": {
+      "cell_accuracy": 1.0,
+      "cells": 12
+    },
+    "drawing_edges": {
+      "DWG-H01": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "extracted": 9,
+        "expected": 9,
+        "edge_type_correct": "4/4"
+      },
+      "DWG-E02": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "extracted": 7,
+        "expected": 7
+      },
+      "DWG-W03": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "extracted": 5,
+        "expected": 5
+      }
+    },
+    "id_resolution": {
+      "accuracy": 1.0,
+      "cases": 32,
+      "false_merges": 0,
+      "negatives": 6,
+      "detail": [
+        {
+          "text": "P.S.04-A",
+          "ocr": false,
+          "expected": "PS-04A",
+          "got": "PS-04A",
+          "ok": true,
+          "how": "exact_id"
+        },
+        {
+          "text": "PS 04A",
+          "ocr": false,
+          "expected": "PS-04A",
+          "got": "PS-04A",
+          "ok": true,
+          "how": "spaced_id"
+        },
+        {
+          "text": "ps-04a",
+          "ocr": false,
+          "expected": "PS-04A",
+          "got": "PS-04A",
+          "ok": true,
+          "how": "exact_id"
+        },
+        {
+          "text": "PS04A",
+          "ocr": false,
+          "expected": "PS-04A",
+          "got": "PS-04A",
+          "ok": true,
+          "how": "exact_id"
+        },
+        {
+          "text": "PS-04",
+          "ocr": false,
+          "expected": "PS-04",
+          "got": "PS-04",
+          "ok": true,
+          "how": "exact_id"
+        },
+        {
+          "text": "PS04",
+          "ocr": false,
+          "expected": "PS-04",
+          "got": "PS-04",
+          "ok": true,
+          "how": "exact_id"
+        },
+        {
+          "text": "P04",
+          "ocr": false,
+          "expected": "PS-04",
+          "got": "PS-04",
+          "ok": true,
+          "how": "exact_id"
+        },
+        {
+          "text": "PS-40",
+          "ocr": false,
+          "expected": "PS-40",
+          "got": "PS-40",
+          "ok": true,
+          "how": "exact_id"
+        },
+        {
+          "text": "IV21",
+          "ocr": false,
+          "expected": "IV-21",
+          "got": "IV-21",
+          "ok": true,
+          "how": "exact_id"
+        },
+        {
+          "text": "Isolation Valve",
+          "ocr": false,
+          "expected": "IV-21",
+          "got": "IV-21",
+          "ok": true,
+          "how": "alias_phrase"
+        },
+        {
+          "text": "Hydraulic Power Pack",
+          "ocr": false,
+          "expected": "HPU",
+          "got": "HPU",
+          "ok": true,
+          "how": "alias_phrase"
+        },
+        {
+          "text": "HP unit",
+          "ocr": false,
+          "expected": "HPU",
+          "got": "HPU",
+          "ok": true,
+          "how": "alias_phrase"
+        },
+        {
+          "text": "Hydraulic Unit",
+          "ocr": false,
+          "expected": "HPU",
+          "got": "HPU",
+          "ok": true,
+          "how": "alias_phrase"
+        },
+        {
+          "text": "hydraulic pack",
+          "ocr": false,
+          "expected": "HPU",
+          "got": "HPU",
+          "ok": true,
+          "how": "alias_phrase"
+        },
+        {
+          "text": "Aegis Controller",
+          "ocr": false,
+          "expected": "PLC-03",
+          "got": "PLC-03",
+          "ok": true,
+          "how": "alias_phrase"
+        },
+        {
+          "text": "HCS Controller",
+          "ocr": false,
+          "expected": "PLC-03",
+          "got": "PLC-03",
+          "ok": true,
+          "how": "alias_phrase"
+        },
+        {
+          "text": "PRESSURE XDCR",
+          "ocr": false,
+          "expected": "PS-04A",
+          "got": "PS-04A",
+          "ok": true,
+          "how": "alias_phrase"
+        },
+        {
+          "text": "A17s",
+          "ocr": false,
+          "expected": "A17",
+          "got": "A17",
+          "ok": true,
+          "how": "plural_stripped"
+        },
+        {
+          "text": "AEG-OM-700",
+          "ocr": false,
+          "expected": "DOC:OM",
+          "got": "DOC:OM",
+          "ok": true,
+          "how": "exact_id"
+        },
+        {
+          "text": "AEG-OM-700 Rev 1",
+          "ocr": false,
+          "expected": "DOC:LEGACY",
+          "got": "DOC:LEGACY",
+          "ok": true,
+          "how": "doc_number_with_revision"
+        },
+        {
+          "text": "Al7",
+          "ocr": true,
+          "expected": "A17",
+          "got": "A17",
+          "ok": true,
+          "how": "ocr_repair"
+        },
+        {
+          "text": "Al19",
+          "ocr": true,
+          "expected": "A19",
+          "got": "A19",
+          "ok": true,
+          "how": "ocr_repair"
+        },
+        {
+          "text": "A117",
+          "ocr": true,
+          "expected": "A17",
+          "got": "A17",
+          "ok": true,
+          "how": "ocr_repair"
+        },
+        {
+          "text": "Al18",
+          "ocr": true,
+          "expected": "A18",
+          "got": "A18",
+          "ok": true,
+          "how": "ocr_repair"
+        },
+        {
+          "text": "Ql",
+          "ocr": true,
+          "expected": "Q1",
+          "got": "Q1",
+          "ok": true,
+          "how": "ocr_repair"
+        },
+        {
+          "text": "AEG-DWG-E0O2",
+          "ocr": true,
+          "expected": "DOC:DWG-E02",
+          "got": "DOC:DWG-E02",
+          "ok": true,
+          "how": "ocr_repair"
+        },
+        {
+          "text": "PS-44",
+          "ocr": false,
+          "expected": null,
+          "got": null,
+          "ok": true,
+          "how": null
+        },
+        {
+          "text": "PS-004",
+          "ocr": false,
+          "expected": null,
+          "got": null,
+          "ok": true,
+          "how": null
+        },
+        {
+          "text": "Al7",
+          "ocr": false,
+          "expected": null,
+          "got": null,
+          "ok": true,
+          "how": null
+        },
+        {
+          "text": "the unit",
+          "ocr": false,
+          "expected": null,
+          "got": null,
+          "ok": true,
+          "how": null
+        },
+        {
+          "text": "PS-400",
+          "ocr": false,
+          "expected": null,
+          "got": null,
+          "ok": true,
+          "how": null
+        },
+        {
+          "text": "A71",
+          "ocr": false,
+          "expected": null,
+          "got": null,
+          "ok": true,
+          "how": null
+        }
+      ]
+    },
+    "claim_audit": {
+      "sampled": 30,
+      "correct": 29,
+      "partially_correct": 1,
+      "wrong": 0,
+      "precision_strict": 0.967,
+      "precision_lenient": 1.0,
+      "stale_entries": [],
+      "seed": 7
+    },
+    "claim_recall": {
+      "recall": 1.0,
+      "facts": 35,
+      "missing": []
+    }
+  },
+  "kb_stats": {
+    "segments": 313,
+    "entities": 85,
+    "claims": 336,
+    "conflicts": 5,
+    "claims_by_rule_family": {
+      "TAB": 23,
+      "REP": 12,
+      "PRE": 10,
+      "PRS": 17,
+      "ALM": 21,
+      "RST": 6,
+      "DOC": 25,
+      "REG": 55,
+      "REV": 28,
+      "DWG": 34,
+      "HMI": 25,
+      "CAL": 8,
+      "CFG": 60,
+      "FLD": 6,
+      "TRN": 6
+    },
+    "claims_by_status": {
+      "current": 219,
+      "superseded": 11,
+      "planned": 3,
+      "observed": 95,
+      "historical": 1,
+      "explicitly_unspecified": 1,
+      "unverified": 6
+    },
+    "claims_by_trust_tier": {
+      "1": 27,
+      "2": 189,
+      "3": 97,
+      "4": 6,
+      "5": 11,
+      "6": 6
+    },
+    "conflicts_by_kind": {
+      "version_scoped": 1,
+      "low_trust_disagreement": 1,
+      "scope_ambiguity": 1,
+      "stale_cross_reference": 2
+    },
+    "entities_by_type": {
+      "component": 22,
+      "alarm": 3,
+      "document": 21,
+      "software_revision": 5,
+      "condition": 1,
+      "procedure": 1,
+      "concept": 4,
+      "config_key": 28
+    },
+    "alias_decisions": {
+      "defined": 12,
+      "same_as": 115,
+      "new_entity": 7,
+      "part_of": 4
+    },
+    "claims_from_ocr": 46,
+    "grounding_failures": 0
+  }
+}

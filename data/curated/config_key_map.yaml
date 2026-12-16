@@ -1,0 +1,116 @@
+# Machine configuration keys -> documentation terminology.
+#
+# The JSON export uses its own snake_case vocabulary that does not match the
+# manuals 1:1. A model could guess these, but a wrong guess here would silently
+# corrupt answers ("threshold" is the trap), so the mapping is explicit,
+# reviewed, and each row says why.
+
+keys:
+  sensors.sensor_ps04a_threshold_bar:
+    entity: HPU
+    predicate: normal_operating_pressure
+    unit: bar
+    scope: {sensor: PS-04A, sw_rev_min: "3.2"}
+    doc_term: "normal HPU discharge pressure / operating pressure setpoint (Operator Manual section 5)"
+    reason: >
+      Value 200 equals the Operator Manual's normal discharge pressure for revision 3.2+ as
+      measured by PS-04A; revision_applicability.sensor_ps04a_threshold_bar applies from
+      firmware 3.2, exactly like the manual. It is NOT an alarm threshold: the alarm limits
+      are separate keys (sensor_ps04a_alarm_low_bar = 150 = A17, sensor_ps04a_alarm_high_bar
+      = 220 = A18). "threshold" here means the setpoint the reading is compared against
+      (Glossary: Setpoint).
+  revision_applicability.sensor_ps04_legacy_threshold_bar.value:
+    entity: HPU
+    predicate: normal_operating_pressure
+    unit: bar
+    scope: {sensor: PS-04, sw_rev_max_exclusive: "3.2"}
+    doc_term: "normal discharge pressure on revisions prior to 3.2 (Operator Manual section 5)"
+    reason: "180 with applies_before_firmware 3.2 mirrors OM section 5 and ECN-1042."
+  sensors.sensor_ps04a_alarm_low_bar:
+    entity: A17
+    predicate: alarm_condition
+    unit: bar
+    op: "<"
+    doc_term: "Alarm A17 (Hydraulic Pressure Low) condition: pressure below 150 bar"
+    reason: "Matches the A17 row of the Alarm Reference (below 150 bar)."
+  sensors.sensor_ps04a_alarm_high_bar:
+    entity: A18
+    predicate: alarm_condition
+    unit: bar
+    op: ">"
+    doc_term: "Alarm A18 (Hydraulic Pressure High) condition: pressure above 220 bar"
+    reason: "Matches the A18 row of the Alarm Reference (above 220 bar)."
+  sensors.sensor_ps04a_signal_type:
+    entity: PS-04A
+    predicate: signal_type
+    doc_term: "PS-04A signal type"
+    reason: "Same 4-20 mA value the HMI diagnostics screen shows for the PS-04A tag."
+  sensors.sensor_ps40_zone:
+    entity: PS-40
+    predicate: location
+    doc_term: "PS-40 location (Component Register: Coolant Loop, Skid B)"
+    reason: "coolant_loop matches the register location of PS-40."
+  sensors.sensor_ps40_note:
+    entity: PS-40
+    predicate: not_same_as
+    value_entity: PS-04A
+    doc_term: "PS-40 is unrelated to the HPU discharge circuit"
+    reason: "The key's own note forbids mapping PS-40 to sensor_ps04a_* keys."
+  alarms.A17.persistence_before_shutdown_seconds:
+    entity: A17
+    predicate: alarm_persistence_action
+    unit: s
+    doc_term: "If A17 persists for more than 10 s, run Shutdown Procedure 4.7 (Maintenance Manual section 4)"
+    reason: "Same 10 s / 4.7 pair as MM section 4 and the Alarm Reference footnote."
+  alarms.A17.shutdown_procedure_ref:
+    entity: A17
+    predicate: alarm_persistence_procedure
+    doc_term: "Shutdown Procedure 4.7"
+    reason: "Procedure number referenced by MM section 4."
+  controller_reset.max_pressure_bar_allowed_for_reset:
+    entity: PLC-03
+    predicate: reset_prohibition
+    unit: bar
+    op: ">"
+    doc_term: "Do not reset PLC-03 while hydraulic pressure is above 50 bar (OM section 7, MM section 3)"
+    reason: "Firmware blocks reset above this value; same 50 bar limit as both manuals."
+  startup_interlocks.valve_iv21_required_state:
+    entity: HPU
+    predicate: startup_precondition
+    precondition_key: iv21_open
+    subject_entity: IV-21
+    doc_term: "Isolation valve IV-21 is OPEN (OM 4.3)"
+    reason: "Startup interlock = precondition for HPU start."
+  startup_interlocks.estop_required_state:
+    entity: HPU
+    predicate: startup_precondition
+    precondition_key: estop_reset
+    subject_entity: E-STOP
+    doc_term: "The emergency stop circuit is RESET (OM 4.3)"
+    reason: "Startup interlock = precondition for HPU start."
+  startup_interlocks.maintenance_panel_required_state:
+    entity: HPU
+    predicate: startup_precondition
+    precondition_key: access_panel_installed
+    subject_entity: MAINT-PANEL
+    doc_term: "Do not start the HPU with the maintenance access panel removed (OM 4.3 warning)"
+    reason: "CLOSED panel = panel installed; the interlock enforces the OM warning."
+  startup_interlocks.fluid_level_required_band:
+    entity: HPU
+    predicate: startup_precondition
+    precondition_key: fluid_level
+    subject_entity: FLUID-LEVEL
+    doc_term: "Hydraulic fluid level is within the normal band on the sight glass (OM 4.3)"
+    reason: "Startup interlock = precondition for HPU start."
+  export_metadata.firmware_version:
+    entity: PLC-03
+    predicate: observed_value
+    label: "firmware revision (this unit)"
+    doc_term: "installed software revision of the exporting controller"
+    reason: "Describes the one controller that produced the export, not the fleet."
+  export_metadata.controller_id:
+    entity: PLC-03
+    predicate: observed_value
+    label: "controller id"
+    doc_term: "HCS Controller PLC-03"
+    reason: "Identity of the exporting controller."

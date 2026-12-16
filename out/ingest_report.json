@@ -1,0 +1,365 @@
+{
+  "OM": {
+    "path": "manuals/operator_manual.pdf",
+    "format": "pdf_text",
+    "segments": 27,
+    "kinds": {
+      "title": 2,
+      "paragraph": 6,
+      "heading": 7,
+      "table_row": 4,
+      "note": 1,
+      "bullet": 3,
+      "warning": 1,
+      "step": 3
+    },
+    "methods": {
+      "native_text": 27
+    },
+    "min_confidence": 1.0,
+    "mean_confidence": 1.0,
+    "doc_number_found_in_text": true,
+    "seconds": 0.04
+  },
+  "MM": {
+    "path": "manuals/maintenance_manual.pdf",
+    "format": "pdf_text",
+    "segments": 18,
+    "kinds": {
+      "title": 2,
+      "paragraph": 7,
+      "heading": 6,
+      "bullet": 3
+    },
+    "methods": {
+      "native_text": 18
+    },
+    "min_confidence": 1.0,
+    "mean_confidence": 1.0,
+    "doc_number_found_in_text": true,
+    "seconds": 0.03
+  },
+  "LEGACY": {
+    "path": "manuals/legacy_manual_v1.html",
+    "format": "html",
+    "segments": 23,
+    "kinds": {
+      "banner": 1,
+      "title": 1,
+      "meta": 2,
+      "heading": 5,
+      "paragraph": 4,
+      "table_row": 3,
+      "bullet": 3,
+      "warning": 1,
+      "step": 3
+    },
+    "methods": {
+      "structured": 23
+    },
+    "min_confidence": 1.0,
+    "mean_confidence": 1.0,
+    "doc_number_found_in_text": true,
+    "seconds": 0.0
+  },
+  "ECN-1042": {
+    "path": "engineering_bulletins/ECN-1042.pdf",
+    "format": "pdf_text",
+    "segments": 13,
+    "kinds": {
+      "title": 2,
+      "kv": 5,
+      "heading": 3,
+      "paragraph": 3
+    },
+    "methods": {
+      "native_text": 13
+    },
+    "min_confidence": 1.0,
+    "mean_confidence": 1.0,
+    "doc_number_found_in_text": true,
+    "seconds": 0.02
+  },
+  "ECN-1058": {
+    "path": "engineering_bulletins/ECN-1058.pdf",
+    "format": "pdf_text",
+    "segments": 11,
+    "kinds": {
+      "title": 2,
+      "kv": 5,
+      "heading": 2,
+      "paragraph": 2
+    },
+    "methods": {
+      "native_text": 11
+    },
+    "min_confidence": 1.0,
+    "mean_confidence": 1.0,
+    "doc_number_found_in_text": true,
+    "seconds": 0.01
+  },
+  "ALARMS": {
+    "path": "reference/alarm_reference.pdf",
+    "format": "pdf_text",
+    "segments": 10,
+    "kinds": {
+      "title": 3,
+      "paragraph": 2,
+      "table_row": 3,
+      "note": 2
+    },
+    "methods": {
+      "native_text": 10
+    },
+    "min_confidence": 1.0,
+    "mean_confidence": 1.0,
+    "doc_number_found_in_text": true,
+    "seconds": 0.03
+  },
+  "REGISTER": {
+    "path": "reference/component_register.xlsx",
+    "format": "xlsx",
+    "segments": 12,
+    "kinds": {
+      "table_row": 12
+    },
+    "methods": {
+      "structured": 12
+    },
+    "min_confidence": 1.0,
+    "mean_confidence": 1.0,
+    "doc_number_found_in_text": false,
+    "seconds": 0.01
+  },
+  "GLOSSARY": {
+    "path": "reference/terminology_glossary.docx",
+    "format": "docx",
+    "segments": 13,
+    "kinds": {
+      "title": 1,
+      "paragraph": 2,
+      "note": 1,
+      "table_row": 9
+    },
+    "methods": {
+      "structured": 13
+    },
+    "min_confidence": 1.0,
+    "mean_confidence": 1.0,
+    "doc_number_found_in_text": true,
+    "seconds": 0.01
+  },
+  "REVHIST": {
+    "path": "reference/revision_history.xlsx",
+    "format": "xlsx",
+    "segments": 5,
+    "kinds": {
+      "table_row": 5
+    },
+    "methods": {
+      "structured": 5
+    },
+    "min_confidence": 1.0,
+    "mean_confidence": 1.0,
+    "doc_number_found_in_text": null,
+    "seconds": 0.01
+  },
+  "DWG-H01": {
+    "path": "diagrams/system_diagram_hydraulic.pdf",
+    "format": "pdf_vector",
+    "segments": 21,
+    "kinds": {
+      "node": 7,
+      "title": 1,
+      "paragraph": 1,
+      "legend": 3,
+      "edge": 9
+    },
+    "methods": {
+      "vector_geometry": 16,
+      "native_text": 5
+    },
+    "min_confidence": 1.0,
+    "mean_confidence": 1.0,
+    "doc_number_found_in_text": true,
+    "seconds": 0.01
+  },
+  "DWG-E02": {
+    "path": "diagrams/system_diagram_electrical.png",
+    "format": "png_diagram",
+    "segments": 18,
+    "kinds": {
+      "node": 7,
+      "edge": 7,
+      "title": 1,
+      "paragraph": 2,
+      "label": 1
+    },
+    "methods": {
+      "ocr": 11,
+      "vector_geometry": 7
+    },
+    "min_confidence": 0.43,
+    "mean_confidence": 0.818,
+    "doc_number_found_in_text": false,
+    "seconds": 1.72
+  },
+  "DWG-W03": {
+    "path": "diagrams/wiring_diagram.pdf",
+    "format": "pdf_vector",
+    "segments": 14,
+    "kinds": {
+      "node": 6,
+      "title": 1,
+      "paragraph": 1,
+      "note": 1,
+      "edge": 5
+    },
+    "methods": {
+      "vector_geometry": 11,
+      "native_text": 3
+    },
+    "min_confidence": 1.0,
+    "mean_confidence": 1.0,
+    "doc_number_found_in_text": true,
+    "seconds": 0.01
+  },
+  "HMI-HOME": {
+    "path": "screenshots/screen_01_home.png",
+    "format": "png_screen",
+    "segments": 14,
+    "kinds": {
+      "title": 1,
+      "heading": 3,
+      "measurement": 1,
+      "paragraph": 2,
+      "kv": 7
+    },
+    "methods": {
+      "ocr": 14
+    },
+    "min_confidence": 0.72,
+    "mean_confidence": 0.906,
+    "doc_number_found_in_text": null,
+    "seconds": 0.39
+  },
+  "HMI-ALARMS": {
+    "path": "screenshots/screen_02_alarms.png",
+    "format": "png_screen",
+    "segments": 7,
+    "kinds": {
+      "title": 1,
+      "table_header": 1,
+      "table_row": 4,
+      "paragraph": 1
+    },
+    "methods": {
+      "ocr": 7
+    },
+    "min_confidence": 0.59,
+    "mean_confidence": 0.773,
+    "doc_number_found_in_text": null,
+    "seconds": 0.85
+  },
+  "HMI-DIAG": {
+    "path": "screenshots/screen_03_diagnostics.png",
+    "format": "png_screen",
+    "segments": 10,
+    "kinds": {
+      "title": 1,
+      "heading": 1,
+      "kv": 7,
+      "paragraph": 1
+    },
+    "methods": {
+      "ocr": 10
+    },
+    "min_confidence": 0.9,
+    "mean_confidence": 0.943,
+    "doc_number_found_in_text": null,
+    "seconds": 0.42
+  },
+  "CALREC": {
+    "path": "scans/scanned_appendix_calibration.pdf",
+    "format": "pdf_scan",
+    "segments": 16,
+    "kinds": {
+      "paragraph": 8,
+      "kv": 5,
+      "table_row": 3
+    },
+    "methods": {
+      "ocr": 16
+    },
+    "min_confidence": 0.77,
+    "mean_confidence": 0.864,
+    "doc_number_found_in_text": null,
+    "seconds": 2.35
+  },
+  "CONFIG": {
+    "path": "configuration/configuration_export.json",
+    "format": "json",
+    "segments": 28,
+    "kinds": {
+      "kv": 28
+    },
+    "methods": {
+      "structured": 28
+    },
+    "min_confidence": 1.0,
+    "mean_confidence": 1.0,
+    "doc_number_found_in_text": null,
+    "seconds": 0.0
+  },
+  "FIELDNOTES": {
+    "path": "low_trust/site_survey_notes.docx",
+    "format": "docx",
+    "segments": 8,
+    "kinds": {
+      "title": 1,
+      "paragraph": 7
+    },
+    "methods": {
+      "structured": 8
+    },
+    "min_confidence": 1.0,
+    "mean_confidence": 1.0,
+    "doc_number_found_in_text": null,
+    "seconds": 0.0
+  },
+  "SDS": {
+    "path": "noise/safety_data_sheet_hydraulic_fluid.pdf",
+    "format": "pdf_text",
+    "segments": 29,
+    "kinds": {
+      "title": 2,
+      "paragraph": 14,
+      "heading": 13
+    },
+    "methods": {
+      "native_text": 29
+    },
+    "min_confidence": 1.0,
+    "mean_confidence": 1.0,
+    "doc_number_found_in_text": true,
+    "seconds": 0.04
+  },
+  "TRAINING": {
+    "path": "extra/training_slide_excerpt.pptx",
+    "format": "pptx",
+    "segments": 16,
+    "kinds": {
+      "title": 1,
+      "paragraph": 10,
+      "note": 1,
+      "table_row": 4
+    },
+    "methods": {
+      "structured": 16
+    },
+    "min_confidence": 1.0,
+    "mean_confidence": 1.0,
+    "doc_number_found_in_text": null,
+    "seconds": 0.01
+  }
+}

@@ -1,0 +1,241 @@
+# Document registry — one entry per source file.
+#
+# Hand-curated on purpose: with 20 files, reading each header and recording its
+# identity, revision, applicability and trust is faster and more reliable than
+# inferring it. The ingestion step cross-checks `doc_number` and `revision`
+# against the text it extracts and warns on mismatch (see ingest/run.py).
+#
+# Trust tiers (lower number = more authoritative when two sources disagree):
+#   1  controlled change notice (ECN) — the most recent, deliberate statement of a change
+#   2  current controlled document (manuals, alarm reference, register, revision history,
+#      glossary, drawings)
+#   3  machine / record data from ONE unit (config export, HMI screenshots, calibration
+#      record) — true for that unit, not necessarily for the fleet
+#   4  training material — restates manuals, explicitly "not a replacement procedure"
+#   5  superseded document — kept for history, never used for current values
+#   6  informal, unreviewed notes — reported, never decisive
+#   9  noise — ingested and indexed, but excluded from answering
+
+documents:
+  - doc_id: OM
+    path: manuals/operator_manual.pdf
+    format: pdf_text
+    title: Operator Manual
+    doc_number: AEG-OM-700
+    revision: "Rev 4"
+    applies_to: {sw_rev_min: "3.2"}
+    status: current
+    trust_tier: 2
+    role: manual
+
+  - doc_id: MM
+    path: manuals/maintenance_manual.pdf
+    format: pdf_text
+    title: Maintenance Manual
+    doc_number: AEG-MM-700
+    revision: "Rev 3"
+    applies_to: {}
+    status: current
+    trust_tier: 2
+    role: manual
+
+  - doc_id: LEGACY
+    path: manuals/legacy_manual_v1.html
+    format: html
+    title: Operator Manual v1 (legacy CMS export)
+    doc_number: AEG-OM-700
+    revision: "Rev 1"
+    applies_to: {sw_rev_min: "3.0", sw_rev_max_exclusive: "3.2"}
+    status: superseded
+    superseded_by: OM
+    trust_tier: 5
+    role: manual
+
+  - doc_id: ECN-1042
+    path: engineering_bulletins/ECN-1042.pdf
+    format: pdf_text
+    title: "ECN-1042 Pressure Sensor Replacement (PS-04 -> PS-04A) and Operating Pressure Update"
+    doc_number: ECN-1042
+    revision: Released
+    applies_to: {sw_rev_min: "3.2"}
+    status: current
+    trust_tier: 1
+    role: change_notice
+
+  - doc_id: ECN-1058
+    path: engineering_bulletins/ECN-1058.pdf
+    format: pdf_text
+    title: ECN-1058 Alarm A17 Threshold Reference Correction
+    doc_number: ECN-1058
+    revision: Released
+    applies_to: {}
+    status: current
+    trust_tier: 1
+    role: change_notice
+
+  - doc_id: ALARMS
+    path: reference/alarm_reference.pdf
+    format: pdf_text
+    title: Alarm Reference
+    doc_number: AEG-AL-700
+    revision: "Rev 5"
+    applies_to: {}
+    status: current
+    trust_tier: 2
+    role: reference
+
+  - doc_id: REGISTER
+    path: reference/component_register.xlsx
+    format: xlsx
+    title: Component Register
+    doc_number: AEG-CR-700
+    revision: unknown
+    applies_to: {}
+    status: current
+    trust_tier: 2
+    role: reference
+    known_gaps: "The workbook itself prints no document number; AEG-CR-700 is taken from references to it in OM, MM, ECN-1042 and the drawings."
+
+  - doc_id: GLOSSARY
+    path: reference/terminology_glossary.docx
+    format: docx
+    title: Terminology Glossary
+    doc_number: AEG-GL-700
+    revision: "Rev 2"
+    applies_to: {}
+    status: current
+    trust_tier: 2
+    role: reference
+    known_gaps: "Self-declared incomplete: no entry for 'HP unit' or 'PS-04'."
+
+  - doc_id: REVHIST
+    path: reference/revision_history.xlsx
+    format: xlsx
+    title: Software/Hardware Revision History
+    doc_number: null
+    revision: unknown
+    applies_to: {}
+    status: current
+    trust_tier: 2
+    role: reference
+
+  - doc_id: DWG-H01
+    path: diagrams/system_diagram_hydraulic.pdf
+    format: pdf_vector
+    title: Hydraulic Schematic
+    doc_number: AEG-DWG-H01
+    revision: unknown
+    applies_to: {}
+    status: current
+    trust_tier: 2
+    role: drawing
+
+  - doc_id: DWG-E02
+    path: diagrams/system_diagram_electrical.png
+    format: png_diagram
+    title: Electrical Schematic
+    doc_number: AEG-DWG-E02
+    revision: unknown
+    applies_to: {}
+    status: current
+    trust_tier: 2
+    role: drawing
+
+  - doc_id: DWG-W03
+    path: diagrams/wiring_diagram.pdf
+    format: pdf_vector
+    title: Instrumentation Wiring Diagram
+    doc_number: AEG-DWG-W03
+    revision: unknown
+    applies_to: {}
+    status: current
+    trust_tier: 2
+    role: drawing
+
+  - doc_id: HMI-HOME
+    path: screenshots/screen_01_home.png
+    format: png_screen
+    title: HMI Home screen
+    doc_number: null
+    revision: null
+    applies_to: {}
+    status: observation
+    trust_tier: 3
+    role: screenshot
+
+  - doc_id: HMI-ALARMS
+    path: screenshots/screen_02_alarms.png
+    format: png_screen
+    title: HMI Alarm List screen
+    doc_number: null
+    revision: null
+    applies_to: {}
+    status: observation
+    trust_tier: 3
+    role: screenshot
+
+  - doc_id: HMI-DIAG
+    path: screenshots/screen_03_diagnostics.png
+    format: png_screen
+    title: HMI Diagnostics screen
+    doc_number: null
+    revision: null
+    applies_to: {}
+    status: observation
+    trust_tier: 3
+    role: screenshot
+
+  - doc_id: CALREC
+    path: scans/scanned_appendix_calibration.pdf
+    format: pdf_scan
+    title: "Appendix C - Sensor Calibration Record (scanned, uncontrolled copy)"
+    doc_number: null
+    revision: null
+    applies_to: {}
+    status: observation
+    trust_tier: 3
+    role: record
+
+  - doc_id: CONFIG
+    path: configuration/configuration_export.json
+    format: json
+    title: Configuration export (PLC-03, firmware 3.2.1)
+    doc_number: null
+    revision: "firmware 3.2.1"
+    applies_to: {}
+    status: observation
+    trust_tier: 3
+    role: machine_data
+
+  - doc_id: FIELDNOTES
+    path: low_trust/site_survey_notes.docx
+    format: docx
+    title: Site Visit Notes - Line 4 HPU (unreviewed)
+    doc_number: null
+    revision: null
+    applies_to: {}
+    status: unreviewed
+    trust_tier: 6
+    role: field_notes
+
+  - doc_id: SDS
+    path: noise/safety_data_sheet_hydraulic_fluid.pdf
+    format: pdf_text
+    title: Safety Data Sheet - HydroFluid-32
+    doc_number: HF32-SDS-06
+    revision: "2025-02-11"
+    applies_to: {}
+    status: noise
+    trust_tier: 9
+    role: noise
+
+  - doc_id: TRAINING
+    path: extra/training_slide_excerpt.pptx
+    format: pptx
+    title: Training slide excerpt (slides 4-6)
+    doc_number: null
+    revision: null
+    applies_to: {}
+    status: current
+    trust_tier: 4
+    role: training

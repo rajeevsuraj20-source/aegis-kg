@@ -1,0 +1,18 @@
+# Development probes: ad-hoc questions tried AFTER the engine existed, to find
+# failure modes. 9 of the first 14 tried failed (fallback, wrong route, or irrelevant
+# passages instead of not_found); each fix was a generic intent/handler change, not a
+# per-question rule. These are therefore NOT
+# a generalisation measure (the held-out set is); they are kept as regression tests.
+questions:
+  - {id: D1, question: "What is PS-04A?", category: summary, expected_status: [answered], must_include: ["Pressure Sensor 04A", "HPU discharge line", "ECN-1042"], must_cite: [REGISTER], may_cite: [OM, ECN-1042]}
+  - {id: D2, question: "What happens if pressure exceeds 220 bar?", category: lookup, expected_status: [answered], must_include: ["A18", "Stop the HPU"], must_cite: [ALARMS], may_cite: [CONFIG]}
+  - {id: D3, question: "Who calibrated PS-04A?", category: lookup, expected_status: [answered], must_include: ["R. Okafor"], must_cite: [CALREC], may_cite: []}
+  - {id: D4, question: "When was PS-04A last calibrated?", category: lookup, expected_status: [answered], must_include: ["2026-01-09"], must_cite: [CALREC], may_cite: [HMI-DIAG]}
+  - {id: D5, question: "What is the flash point of the hydraulic fluid?", category: noise, expected_status: [out_of_scope], must_include: ["out of scope"], must_cite: [], may_cite: []}
+  - {id: D6, question: "Is TB-7 the same as PS-04A?", category: alias, expected_status: [answered], must_include: ["No", "signal loop"], must_cite: [REGISTER], may_cite: [DWG-E02]}
+  - {id: D7, question: "What does the wiring diagram call PS-04A?", category: alias, expected_status: [answered], must_include: ["PRESSURE XDCR"], must_cite: [DWG-W03], may_cite: []}
+  - {id: D8, question: "Is PS-04A compatible with firmware 3.1?", category: version, expected_status: [answered], must_include: ["No", "3.2"], must_cite: [ECN-1042], may_cite: [REGISTER]}
+  - {id: D9, question: "What is A19?", category: lookup, expected_status: [answered], must_include: ["signal invalid"], must_cite: [ALARMS], may_cite: [REGISTER, ECN-1042]}
+  - {id: D10, question: "What is the weather in Kochi?", category: unanswerable, expected_status: [not_found], must_include: [], must_cite: [], may_cite: []}
+  - {id: D11, question: "How long is the warranty on the HPU?", category: unanswerable, expected_status: [not_found], must_include: ["warranty"], must_cite: [], may_cite: []}
+  - {id: D12, question: "Where is the HPU located?", category: lookup, expected_status: [answered], must_include: ["Skid A, Bay 2"], must_cite: [REGISTER], may_cite: []}

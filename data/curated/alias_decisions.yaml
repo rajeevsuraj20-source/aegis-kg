@@ -1,0 +1,105 @@
+# Alias / identity decisions that need human judgement.
+#
+# Most identity links are made by code and logged automatically in
+# out/alias_decisions.json:
+#   * Component Register "Known Aliases" column          -> same_as
+#   * punctuation/case normalisation (P.S.04-A -> PS04A) -> same_as
+#   * drawing labels "<ID> <description>"                -> same_as or part_of
+#   * OCR confusion repair (Al7 -> A17), OCR segments only
+# The entries below are the ones a rule cannot justify on its own. Each names the
+# evidence segment(s) a reviewer should read. `indexable: false` keeps a label
+# out of automatic text linking because it is too generic to be safe.
+
+decisions:
+  - label: "PRESSURE XDCR"
+    entity: PS-04A
+    decision: same_as
+    reason: >
+      AEG-DWG-W03 deliberately avoids register IDs. Its own note says the field device at
+      Connector J-14 / Terminal Block TB-7 "is the HPU discharge pressure transducer described
+      elsewhere as PS-04A", and the Component Register row for TB-7 says it "corresponds to the
+      PS-04A signal loop". Two independent sources, same conclusion.
+    evidence_hint: ["DWG-W03 note", "REGISTER row TB-7"]
+    indexable: true
+
+  - label: "pressure transducer"
+    entity: PS-04A
+    decision: same_as
+    reason: >
+      'XDCR' is the standard abbreviation of 'transducer'; within this package the only
+      pressure transducer named is the HPU discharge sensor (Glossary: PS-04A is 'the HPU
+      discharge pressure transducer'). Scoped to revision 3.2+; on older units the same role
+      is PS-04.
+    evidence_hint: ["GLOSSARY row PS-04A"]
+    indexable: true
+
+  - label: "hydraulic pack"
+    entity: HPU
+    decision: same_as
+    reason: >
+      Training slide 2 says techs call the Hydraulic Power Unit the "hydraulic pack" ... "same
+      thing". Training material is tier 4, but the statement is explicit and matches the
+      register alias 'Hydraulic Power Pack'.
+    evidence_hint: ["TRAINING slide 2"]
+    indexable: true
+
+  - label: "the unit"
+    entity: HPU
+    decision: same_as
+    reason: >
+      Same slide 2 statement. Recorded, but NOT used for automatic linking: "the unit" is used
+      generically elsewhere (e.g. "Aegis units", "unit label") and would create false links.
+    evidence_hint: ["TRAINING slide 2"]
+    indexable: false
+
+  - label: "Hydraulic Power Pack"
+    entity: HPU
+    decision: same_as
+    reason: >
+      Listed as a known alias in the Component Register; used by the superseded v1 manual and
+      once by the current Maintenance Manual (section 7, "Hydraulic Power Pack (HPU)"). The
+      glossary omits it, but the glossary itself warns that absence does not mean a different
+      thing.
+    evidence_hint: ["REGISTER row HPU", "MM section 7", "GLOSSARY note"]
+    indexable: true
+
+  - label: "emergency stop"
+    entity: E-STOP
+    decision: same_as
+    reason: >
+      'Emergency stop', 'Emergency Stop', 'E-stop' and config key estop_* all denote the
+      emergency stop circuit that must be RESET before HPU start. Not merged with KA1 (the
+      E-STOP SAFETY RELAY on AEG-DWG-E02): the relay is one part of the circuit, so it is
+      linked with part_of instead.
+    evidence_hint: ["OM 4.3", "CONFIG startup_interlocks", "DWG-E02 node KA1"]
+    indexable: true
+
+  - label: "maintenance access panel"
+    entity: MAINT-PANEL
+    decision: same_as
+    reason: >
+      'maintenance access panel' (OM, MM), 'Maintenance Panel' (HMI home), 'Access panel'
+      (training) and config key maintenance_panel_* name the same HPU housing panel.
+    evidence_hint: ["OM 4.3 warning", "MM section 7", "HMI-HOME interlocks"]
+    indexable: true
+
+# Explicit NON-identities that look alike. The resolver refuses fuzzy merging in
+# general; these are listed so the test-suite can assert them.
+not_same:
+  - [PS-04, PS-04A, "PS-04A supersedes PS-04 (ECN-1042); different part, not form-fit-function interchangeable."]
+  - [PS-04, PS-40, "PS-40 is in the coolant loop on Skid B; register: 'NOT related to the HPU discharge circuit'. One transposition apart, which is why fuzzy matching is disabled for non-OCR text."]
+  - [PS-04A, PS-40, "Same register note; config: 'do not map to sensor_ps04a_* keys'."]
+  - [E-STOP, KA1, "KA1 is the safety relay in the e-stop circuit, not the circuit itself (part_of)."]
+
+# Entities that exist in the documents but not in the Component Register.
+# (Diagram nodes are created automatically from drawings; these are the ones
+# that only appear in prose or config.)
+extra_entities:
+  - {entity_id: E-STOP, etype: component, kind: safety_circuit, name: "Emergency Stop circuit",
+     aliases: ["emergency stop circuit", "Emergency Stop", "E-stop", "estop"]}
+  - {entity_id: MAINT-PANEL, etype: component, kind: enclosure, name: "HPU maintenance access panel",
+     aliases: ["maintenance access panel", "Maintenance Panel", "Access panel", "access panel"]}
+  - {entity_id: FLUID-LEVEL, etype: condition, kind: condition, name: "Hydraulic fluid level (sight glass)",
+     aliases: ["hydraulic fluid level", "Fluid level", "Hydraulic Fluid Level", "sight glass"]}
+  - {entity_id: PROC-4.7, etype: procedure, kind: procedure, name: "Shutdown Procedure 4.7",
+     aliases: ["Shutdown Procedure 4.7", "Shutdown Proc. 4.7", "Procedure 4.7"]}

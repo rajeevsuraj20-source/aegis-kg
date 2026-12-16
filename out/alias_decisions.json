@@ -1,0 +1,1493 @@
+[
+ {
+  "label": "HPU",
+  "entity": "HPU",
+  "decision": "defined",
+  "reason": "Component Register row",
+  "sources": [
+   "REGISTER#001"
+  ],
+  "confidence": 1.0
+ },
+ {
+  "label": "Hydraulic Unit",
+  "entity": "HPU",
+  "decision": "same_as",
+  "reason": "Listed in Component Register 'Known Aliases'",
+  "sources": [
+   "REGISTER#001"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "HP unit",
+  "entity": "HPU",
+  "decision": "same_as",
+  "reason": "Listed in Component Register 'Known Aliases'",
+  "sources": [
+   "REGISTER#001"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "Hydraulic Power Pack",
+  "entity": "HPU",
+  "decision": "same_as",
+  "reason": "Listed in Component Register 'Known Aliases'",
+  "sources": [
+   "REGISTER#001"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "IV-21",
+  "entity": "IV-21",
+  "decision": "defined",
+  "reason": "Component Register row",
+  "sources": [
+   "REGISTER#002"
+  ],
+  "confidence": 1.0
+ },
+ {
+  "label": "Isolation Valve",
+  "entity": "IV-21",
+  "decision": "same_as",
+  "reason": "Listed in Component Register 'Known Aliases'",
+  "sources": [
+   "REGISTER#002"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "IV21",
+  "entity": "IV-21",
+  "decision": "same_as",
+  "reason": "Listed in Component Register 'Known Aliases'",
+  "sources": [
+   "REGISTER#002"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "PS-04",
+  "entity": "PS-04",
+  "decision": "defined",
+  "reason": "Component Register row",
+  "sources": [
+   "REGISTER#003"
+  ],
+  "confidence": 1.0
+ },
+ {
+  "label": "PRESSURE SENSOR 04",
+  "entity": "PS-04",
+  "decision": "same_as",
+  "reason": "Listed in Component Register 'Known Aliases'",
+  "sources": [
+   "REGISTER#003"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "P04",
+  "entity": "PS-04",
+  "decision": "same_as",
+  "reason": "Listed in Component Register 'Known Aliases'",
+  "sources": [
+   "REGISTER#003"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "PS04",
+  "entity": "PS-04",
+  "decision": "same_as",
+  "reason": "Listed in Component Register 'Known Aliases'",
+  "sources": [
+   "REGISTER#003"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "PS-04A",
+  "entity": "PS-04A",
+  "decision": "defined",
+  "reason": "Component Register row",
+  "sources": [
+   "REGISTER#004"
+  ],
+  "confidence": 1.0
+ },
+ {
+  "label": "P04A",
+  "entity": "PS-04A",
+  "decision": "same_as",
+  "reason": "Listed in Component Register 'Known Aliases'",
+  "sources": [
+   "REGISTER#004"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "PS04A",
+  "entity": "PS-04A",
+  "decision": "same_as",
+  "reason": "Listed in Component Register 'Known Aliases'",
+  "sources": [
+   "REGISTER#004"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "PS-40",
+  "entity": "PS-40",
+  "decision": "defined",
+  "reason": "Component Register row",
+  "sources": [
+   "REGISTER#005"
+  ],
+  "confidence": 1.0
+ },
+ {
+  "label": "P40",
+  "entity": "PS-40",
+  "decision": "same_as",
+  "reason": "Listed in Component Register 'Known Aliases'",
+  "sources": [
+   "REGISTER#005"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "PS40",
+  "entity": "PS-40",
+  "decision": "same_as",
+  "reason": "Listed in Component Register 'Known Aliases'",
+  "sources": [
+   "REGISTER#005"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "PLC-03",
+  "entity": "PLC-03",
+  "decision": "defined",
+  "reason": "Component Register row",
+  "sources": [
+   "REGISTER#006"
+  ],
+  "confidence": 1.0
+ },
+ {
+  "label": "Controller",
+  "entity": "PLC-03",
+  "decision": "same_as",
+  "reason": "Listed in Component Register 'Known Aliases'",
+  "sources": [
+   "REGISTER#006"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "Aegis Controller",
+  "entity": "PLC-03",
+  "decision": "same_as",
+  "reason": "Listed in Component Register 'Known Aliases'",
+  "sources": [
+   "REGISTER#006"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "A17",
+  "entity": "A17",
+  "decision": "defined",
+  "reason": "Component Register row",
+  "sources": [
+   "REGISTER#007"
+  ],
+  "confidence": 1.0
+ },
+ {
+  "label": "A18",
+  "entity": "A18",
+  "decision": "defined",
+  "reason": "Component Register row",
+  "sources": [
+   "REGISTER#008"
+  ],
+  "confidence": 1.0
+ },
+ {
+  "label": "A19",
+  "entity": "A19",
+  "decision": "defined",
+  "reason": "Component Register row",
+  "sources": [
+   "REGISTER#009"
+  ],
+  "confidence": 1.0
+ },
+ {
+  "label": "TB-7",
+  "entity": "TB-7",
+  "decision": "defined",
+  "reason": "Component Register row",
+  "sources": [
+   "REGISTER#010"
+  ],
+  "confidence": 1.0
+ },
+ {
+  "label": "Q1",
+  "entity": "Q1",
+  "decision": "defined",
+  "reason": "Component Register row",
+  "sources": [
+   "REGISTER#011"
+  ],
+  "confidence": 1.0
+ },
+ {
+  "label": "T1",
+  "entity": "T1",
+  "decision": "defined",
+  "reason": "Component Register row",
+  "sources": [
+   "REGISTER#012"
+  ],
+  "confidence": 1.0
+ },
+ {
+  "label": "operator manual",
+  "entity": "DOC:OM",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "operator's manual",
+  "entity": "DOC:OM",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "operators manual",
+  "entity": "DOC:OM",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "maintenance manual",
+  "entity": "DOC:MM",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "legacy manual",
+  "entity": "DOC:LEGACY",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "v1 manual",
+  "entity": "DOC:LEGACY",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "legacy operator manual",
+  "entity": "DOC:LEGACY",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "operator manual v1",
+  "entity": "DOC:LEGACY",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "ECN-1042",
+  "entity": "DOC:ECN-1042",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "ECN 1042",
+  "entity": "DOC:ECN-1042",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "ECN-1058",
+  "entity": "DOC:ECN-1058",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "ECN 1058",
+  "entity": "DOC:ECN-1058",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "alarm reference",
+  "entity": "DOC:ALARMS",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "component register",
+  "entity": "DOC:REGISTER",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "terminology glossary",
+  "entity": "DOC:GLOSSARY",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "glossary",
+  "entity": "DOC:GLOSSARY",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "revision history",
+  "entity": "DOC:REVHIST",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "hydraulic schematic",
+  "entity": "DOC:DWG-H01",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "hydraulic diagram",
+  "entity": "DOC:DWG-H01",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "hydraulic system diagram",
+  "entity": "DOC:DWG-H01",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "electrical schematic",
+  "entity": "DOC:DWG-E02",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "electrical diagram",
+  "entity": "DOC:DWG-E02",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "electrical system diagram",
+  "entity": "DOC:DWG-E02",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "wiring diagram",
+  "entity": "DOC:DWG-W03",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "instrumentation wiring diagram",
+  "entity": "DOC:DWG-W03",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "home screen",
+  "entity": "DOC:HMI-HOME",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "home screenshot",
+  "entity": "DOC:HMI-HOME",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "alarm list screen",
+  "entity": "DOC:HMI-ALARMS",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "alarm screen",
+  "entity": "DOC:HMI-ALARMS",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "alarms screenshot",
+  "entity": "DOC:HMI-ALARMS",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "alarm screenshot",
+  "entity": "DOC:HMI-ALARMS",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "diagnostics screen",
+  "entity": "DOC:HMI-DIAG",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "diagnostics screenshot",
+  "entity": "DOC:HMI-DIAG",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "diagnostic screenshot",
+  "entity": "DOC:HMI-DIAG",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "diagnostics page",
+  "entity": "DOC:HMI-DIAG",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "calibration record",
+  "entity": "DOC:CALREC",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "calibration appendix",
+  "entity": "DOC:CALREC",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "scanned appendix",
+  "entity": "DOC:CALREC",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "configuration export",
+  "entity": "DOC:CONFIG",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "config export",
+  "entity": "DOC:CONFIG",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "configuration dump",
+  "entity": "DOC:CONFIG",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "site survey notes",
+  "entity": "DOC:FIELDNOTES",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "field notes",
+  "entity": "DOC:FIELDNOTES",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "site visit notes",
+  "entity": "DOC:FIELDNOTES",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "field engineer notes",
+  "entity": "DOC:FIELDNOTES",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "safety data sheet",
+  "entity": "DOC:SDS",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "msds",
+  "entity": "DOC:SDS",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "training slide deck",
+  "entity": "DOC:TRAINING",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "training slides",
+  "entity": "DOC:TRAINING",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "slide deck",
+  "entity": "DOC:TRAINING",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "training deck",
+  "entity": "DOC:TRAINING",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "training material",
+  "entity": "DOC:TRAINING",
+  "decision": "same_as",
+  "reason": "Everyday name for this document",
+  "sources": [
+   "manifest"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "AEG-OM-700",
+  "entity": "DOC:OM",
+  "decision": "same_as",
+  "reason": "Doc number shared by ['OM', 'LEGACY']; a bare number resolves to the current revision (Rev 4); the superseded one needs an explicit revision.",
+  "sources": [
+   "manifest"
+  ],
+  "confidence": 1.0
+ },
+ {
+  "label": "emergency stop circuit",
+  "entity": "E-STOP",
+  "decision": "same_as",
+  "reason": "Curated name variant (see alias_decisions.yaml)",
+  "sources": [
+   "curated"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "Emergency Stop",
+  "entity": "E-STOP",
+  "decision": "same_as",
+  "reason": "Curated name variant (see alias_decisions.yaml)",
+  "sources": [
+   "curated"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "E-stop",
+  "entity": "E-STOP",
+  "decision": "same_as",
+  "reason": "Curated name variant (see alias_decisions.yaml)",
+  "sources": [
+   "curated"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "estop",
+  "entity": "E-STOP",
+  "decision": "same_as",
+  "reason": "Curated name variant (see alias_decisions.yaml)",
+  "sources": [
+   "curated"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "maintenance access panel",
+  "entity": "MAINT-PANEL",
+  "decision": "same_as",
+  "reason": "Curated name variant (see alias_decisions.yaml)",
+  "sources": [
+   "curated"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "Maintenance Panel",
+  "entity": "MAINT-PANEL",
+  "decision": "same_as",
+  "reason": "Curated name variant (see alias_decisions.yaml)",
+  "sources": [
+   "curated"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "Access panel",
+  "entity": "MAINT-PANEL",
+  "decision": "same_as",
+  "reason": "Curated name variant (see alias_decisions.yaml)",
+  "sources": [
+   "curated"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "hydraulic fluid level",
+  "entity": "FLUID-LEVEL",
+  "decision": "same_as",
+  "reason": "Curated name variant (see alias_decisions.yaml)",
+  "sources": [
+   "curated"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "Fluid level",
+  "entity": "FLUID-LEVEL",
+  "decision": "same_as",
+  "reason": "Curated name variant (see alias_decisions.yaml)",
+  "sources": [
+   "curated"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "sight glass",
+  "entity": "FLUID-LEVEL",
+  "decision": "same_as",
+  "reason": "Curated name variant (see alias_decisions.yaml)",
+  "sources": [
+   "curated"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "Shutdown Procedure 4.7",
+  "entity": "PROC-4.7",
+  "decision": "same_as",
+  "reason": "Curated name variant (see alias_decisions.yaml)",
+  "sources": [
+   "curated"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "Shutdown Proc. 4.7",
+  "entity": "PROC-4.7",
+  "decision": "same_as",
+  "reason": "Curated name variant (see alias_decisions.yaml)",
+  "sources": [
+   "curated"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "Procedure 4.7",
+  "entity": "PROC-4.7",
+  "decision": "same_as",
+  "reason": "Curated name variant (see alias_decisions.yaml)",
+  "sources": [
+   "curated"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "PRESSURE XDCR",
+  "entity": "PS-04A",
+  "decision": "same_as",
+  "reason": "AEG-DWG-W03 deliberately avoids register IDs. Its own note says the field device at Connector J-14 / Terminal Block TB-7 \"is the HPU discharge pressure transducer described elsewhere as PS-04A\", and the Component Register row for TB-7 says it \"corresponds to the PS-04A signal loop\". Two independent sources, same conclusion.",
+  "sources": [
+   "DWG-W03 note",
+   "REGISTER row TB-7"
+  ],
+  "indexable": true,
+  "confidence": 0.9
+ },
+ {
+  "label": "pressure transducer",
+  "entity": "PS-04A",
+  "decision": "same_as",
+  "reason": "'XDCR' is the standard abbreviation of 'transducer'; within this package the only pressure transducer named is the HPU discharge sensor (Glossary: PS-04A is 'the HPU discharge pressure transducer'). Scoped to revision 3.2+; on older units the same role is PS-04.",
+  "sources": [
+   "GLOSSARY row PS-04A"
+  ],
+  "indexable": true,
+  "confidence": 0.9
+ },
+ {
+  "label": "hydraulic pack",
+  "entity": "HPU",
+  "decision": "same_as",
+  "reason": "Training slide 2 says techs call the Hydraulic Power Unit the \"hydraulic pack\" ... \"same thing\". Training material is tier 4, but the statement is explicit and matches the register alias 'Hydraulic Power Pack'.",
+  "sources": [
+   "TRAINING slide 2"
+  ],
+  "indexable": true,
+  "confidence": 0.9
+ },
+ {
+  "label": "the unit",
+  "entity": "HPU",
+  "decision": "same_as",
+  "reason": "Same slide 2 statement. Recorded, but NOT used for automatic linking: \"the unit\" is used generically elsewhere (e.g. \"Aegis units\", \"unit label\") and would create false links.",
+  "sources": [
+   "TRAINING slide 2"
+  ],
+  "indexable": false,
+  "confidence": 0.9
+ },
+ {
+  "label": "PLC-03 (HCS Controller)",
+  "entity": "PLC-03",
+  "decision": "same_as",
+  "reason": "Drawing label = known ID + parenthetical [' ']",
+  "sources": [
+   "DWG-H01#001"
+  ],
+  "confidence": 0.9
+ },
+ {
+  "label": "Hydraulic Power Unit (HPU)",
+  "entity": "HPU",
+  "decision": "same_as",
+  "reason": "Drawing label = known ID + parenthetical [' ']",
+  "sources": [
+   "DWG-H01#002"
+  ],
+  "confidence": 0.9
+ },
+ {
+  "label": "PS-04A",
+  "entity": "PS-04A",
+  "decision": "same_as",
+  "reason": "Drawing label = known ID",
+  "sources": [
+   "DWG-H01#003"
+  ],
+  "confidence": 1.0
+ },
+ {
+  "label": "IV-21",
+  "entity": "IV-21",
+  "decision": "same_as",
+  "reason": "Drawing label = known ID",
+  "sources": [
+   "DWG-H01#004"
+  ],
+  "confidence": 1.0
+ },
+ {
+  "label": "Main Reservoir",
+  "entity": "DWG-H01:MAIN-RESERVOIR",
+  "decision": "same_as",
+  "reason": "Drawing node label",
+  "sources": [
+   "DWG-H01#005"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "Main Reservoir",
+  "entity": "DWG-H01:MAIN-RESERVOIR",
+  "decision": "new_entity",
+  "reason": "No register ID or alias matches this drawing label; created from the drawing",
+  "sources": [
+   "DWG-H01#005"
+  ],
+  "confidence": 0.8
+ },
+ {
+  "label": "Press Circuit",
+  "entity": "DWG-H01:PRESS-CIRCUIT",
+  "decision": "same_as",
+  "reason": "Drawing node label",
+  "sources": [
+   "DWG-H01#006"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "Press Circuit",
+  "entity": "DWG-H01:PRESS-CIRCUIT",
+  "decision": "new_entity",
+  "reason": "No register ID or alias matches this drawing label; created from the drawing",
+  "sources": [
+   "DWG-H01#006"
+  ],
+  "confidence": 0.8
+ },
+ {
+  "label": "Auxiliary Reservoir",
+  "entity": "DWG-H01:AUXILIARY-RESERVOIR",
+  "decision": "same_as",
+  "reason": "Drawing node label",
+  "sources": [
+   "DWG-H01#007"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "Auxiliary Reservoir",
+  "entity": "DWG-H01:AUXILIARY-RESERVOIR",
+  "decision": "new_entity",
+  "reason": "No register ID or alias matches this drawing label; created from the drawing",
+  "sources": [
+   "DWG-H01#007"
+  ],
+  "confidence": 0.8
+ },
+ {
+  "label": "PLC-03",
+  "entity": "PLC-03",
+  "decision": "same_as",
+  "reason": "Drawing label = known ID",
+  "sources": [
+   "DWG-W03#001"
+  ],
+  "confidence": 1.0
+ },
+ {
+  "label": "Terminal Block TB-7",
+  "entity": "TB-7",
+  "decision": "same_as",
+  "reason": "Drawing label = known ID + words of its own name 'Terminal Block'",
+  "sources": [
+   "DWG-W03#002"
+  ],
+  "confidence": 1.0
+ },
+ {
+  "label": "Connector J-14",
+  "entity": "J-14",
+  "decision": "same_as",
+  "reason": "Drawing node label",
+  "sources": [
+   "DWG-W03#003"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "Connector J-14",
+  "entity": "J-14",
+  "decision": "new_entity",
+  "reason": "ID-shaped token 'J-14' is not in the Component Register; created and flagged as unregistered",
+  "sources": [
+   "DWG-W03#003"
+  ],
+  "confidence": 0.8
+ },
+ {
+  "label": "Connector J-15",
+  "entity": "J-15",
+  "decision": "same_as",
+  "reason": "Drawing node label",
+  "sources": [
+   "DWG-W03#004"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "Connector J-15",
+  "entity": "J-15",
+  "decision": "new_entity",
+  "reason": "ID-shaped token 'J-15' is not in the Component Register; created and flagged as unregistered",
+  "sources": [
+   "DWG-W03#004"
+  ],
+  "confidence": 0.8
+ },
+ {
+  "label": "PRESSURE XDCR (field device)",
+  "entity": "PS-04A",
+  "decision": "same_as",
+  "reason": "Drawing label = known ID + parenthetical ['field device']",
+  "sources": [
+   "DWG-W03#005"
+  ],
+  "confidence": 0.9
+ },
+ {
+  "label": "IV-21 SOLENOID",
+  "entity": "IV-21:SOLENOID",
+  "decision": "same_as",
+  "reason": "Drawing node label",
+  "sources": [
+   "DWG-W03#006"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "IV-21 SOLENOID",
+  "entity": "IV-21:SOLENOID",
+  "decision": "part_of",
+  "reason": "Label contains known ID IV-21 plus descriptive words 'Solenoid': treated as a part of IV-21, not IV-21 itself",
+  "sources": [
+   "DWG-W03#006"
+  ],
+  "confidence": 0.85,
+  "parent": "IV-21"
+ },
+ {
+  "label": "Ql",
+  "entity": "Q1",
+  "decision": "same_as",
+  "reason": "OCR confusion map 'Ql'->'Q1'",
+  "sources": [
+   "DWG-E02#001"
+  ],
+  "confidence": 0.75,
+  "method": "ocr_repair"
+ },
+ {
+  "label": "MAIN DISCONNECT Ql",
+  "entity": "Q1",
+  "decision": "same_as",
+  "reason": "Drawing label = known ID",
+  "sources": [
+   "DWG-E02#001"
+  ],
+  "confidence": 0.75
+ },
+ {
+  "label": "CONTROL XFMR T1 480:120V",
+  "entity": "T1",
+  "decision": "same_as",
+  "reason": "Drawing label = known ID + words of its own name 'Control Transformer' + rating ['480:120V']",
+  "sources": [
+   "DWG-E02#002"
+  ],
+  "confidence": 1.0
+ },
+ {
+  "label": "PLC-03 24VDC POWER SUPPLY",
+  "entity": "PLC-03:POWER-SUPPLY",
+  "decision": "same_as",
+  "reason": "Drawing node label",
+  "sources": [
+   "DWG-E02#003"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "PLC-03 24VDC POWER SUPPLY",
+  "entity": "PLC-03:POWER-SUPPLY",
+  "decision": "part_of",
+  "reason": "Label contains known ID PLC-03 plus descriptive words 'Power Supply': treated as a part of PLC-03, not PLC-03 itself",
+  "sources": [
+   "DWG-E02#003"
+  ],
+  "confidence": 0.85,
+  "parent": "PLC-03"
+ },
+ {
+  "label": "PLC-03 I/O RACK",
+  "entity": "PLC-03:I-O-RACK",
+  "decision": "same_as",
+  "reason": "Drawing node label",
+  "sources": [
+   "DWG-E02#004"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "PLC-03 I/O RACK",
+  "entity": "PLC-03:I-O-RACK",
+  "decision": "part_of",
+  "reason": "Label contains known ID PLC-03 plus descriptive words 'I/O Rack': treated as a part of PLC-03, not PLC-03 itself",
+  "sources": [
+   "DWG-E02#004"
+  ],
+  "confidence": 0.85,
+  "parent": "PLC-03"
+ },
+ {
+  "label": "E-STOP SAFETY RELAY KA1",
+  "entity": "KA1",
+  "decision": "same_as",
+  "reason": "Drawing node label",
+  "sources": [
+   "DWG-E02#005"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "E-STOP SAFETY RELAY KA1",
+  "entity": "KA1",
+  "decision": "new_entity",
+  "reason": "'KA1' is not in the Component Register; created (flagged unregistered) as part_of E-STOP because the label also names E-STOP",
+  "sources": [
+   "DWG-E02#005"
+  ],
+  "confidence": 0.8,
+  "parent": "E-STOP"
+ },
+ {
+  "label": "SENSOR LOOP POWER 24VDC",
+  "entity": "DWG-E02:SENSOR-LOOP-POWER-24VDC",
+  "decision": "same_as",
+  "reason": "Drawing node label",
+  "sources": [
+   "DWG-E02#006"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "SENSOR LOOP POWER 24VDC",
+  "entity": "DWG-E02:SENSOR-LOOP-POWER-24VDC",
+  "decision": "new_entity",
+  "reason": "No register ID or alias matches this drawing label; created from the drawing",
+  "sources": [
+   "DWG-E02#006"
+  ],
+  "confidence": 0.8
+ },
+ {
+  "label": "IV-21 VALVE DRIVER",
+  "entity": "IV-21:VALVE-DRIVER",
+  "decision": "same_as",
+  "reason": "Drawing node label",
+  "sources": [
+   "DWG-E02#007"
+  ],
+  "indexable": true,
+  "confidence": 1.0
+ },
+ {
+  "label": "IV-21 VALVE DRIVER",
+  "entity": "IV-21:VALVE-DRIVER",
+  "decision": "part_of",
+  "reason": "Label contains known ID IV-21 plus descriptive words 'Valve Driver': treated as a part of IV-21, not IV-21 itself",
+  "sources": [
+   "DWG-E02#007"
+  ],
+  "confidence": 0.85,
+  "parent": "IV-21"
+ },
+ {
+  "label": "Ql",
+  "entity": "Q1",
+  "decision": "same_as",
+  "reason": "OCR confusion map 'Ql'->'Q1'",
+  "sources": [
+   "DWG-E02#001"
+  ],
+  "confidence": 0.75,
+  "method": "ocr_repair"
+ },
+ {
+  "label": "AEG-DWG-E0O2",
+  "entity": "DOC:DWG-E02",
+  "decision": "same_as",
+  "reason": "OCR: dropped inserted glyph 'O' ('AEG-DWG-E0O2'->'AEG-DWG-E02')",
+  "sources": [
+   "DWG-E02#015"
+  ],
+  "confidence": 0.6,
+  "method": "ocr_repair"
+ },
+ {
+  "label": "Al7",
+  "entity": "A17",
+  "decision": "same_as",
+  "reason": "OCR confusion map 'Al7'->'A17'",
+  "sources": [
+   "HMI-ALARMS#003"
+  ],
+  "confidence": 0.75,
+  "method": "ocr_repair"
+ },
+ {
+  "label": "Al19",
+  "entity": "A19",
+  "decision": "same_as",
+  "reason": "OCR: dropped inserted glyph 'l' ('Al19'->'A19')",
+  "sources": [
+   "HMI-ALARMS#004"
+  ],
+  "confidence": 0.6,
+  "method": "ocr_repair"
+ },
+ {
+  "label": "Al7",
+  "entity": "A17",
+  "decision": "same_as",
+  "reason": "OCR confusion map 'Al7'->'A17'",
+  "sources": [
+   "HMI-ALARMS#005"
+  ],
+  "confidence": 0.75,
+  "method": "ocr_repair"
+ },
+ {
+  "label": "Al17",
+  "entity": "A17",
+  "decision": "same_as",
+  "reason": "OCR: dropped inserted glyph 'l' ('Al17'->'A17')",
+  "sources": [
+   "HMI-ALARMS#007"
+  ],
+  "confidence": 0.6,
+  "method": "ocr_repair"
+ },
+ {
+  "label": "Al7",
+  "entity": "A17",
+  "decision": "same_as",
+  "reason": "OCR confusion map 'Al7'->'A17'",
+  "sources": [
+   "HMI-ALARMS#003"
+  ],
+  "confidence": 0.75,
+  "method": "ocr_repair"
+ },
+ {
+  "label": "Al19",
+  "entity": "A19",
+  "decision": "same_as",
+  "reason": "OCR: dropped inserted glyph 'l' ('Al19'->'A19')",
+  "sources": [
+   "HMI-ALARMS#004"
+  ],
+  "confidence": 0.6,
+  "method": "ocr_repair"
+ },
+ {
+  "label": "Al7",
+  "entity": "A17",
+  "decision": "same_as",
+  "reason": "OCR confusion map 'Al7'->'A17'",
+  "sources": [
+   "HMI-ALARMS#005"
+  ],
+  "confidence": 0.75,
+  "method": "ocr_repair"
+ },
+ {
+  "label": "Al17",
+  "entity": "A17",
+  "decision": "same_as",
+  "reason": "OCR: dropped inserted glyph 'l' ('Al17'->'A17')",
+  "sources": [
+   "HMI-ALARMS#007"
+  ],
+  "confidence": 0.6,
+  "method": "ocr_repair"
+ }
+]

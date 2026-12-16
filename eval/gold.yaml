@@ -1,0 +1,184 @@
+# Gold expectations for the 23 questions in evaluation_questions.pdf.
+#
+# Each expectation was written by reading the source documents, not the system's
+# output. Fields:
+#   expected_status  statuses that count as correct
+#   must_include     facts that must appear in the answer text (case-insensitive;
+#                    "a|b" means either a or b)
+#   must_not_include strings whose presence means a wrong / hallucinated answer
+#   must_cite        documents that must appear among the evidence
+#   may_cite         other documents that legitimately support the answer
+#                    (citation precision = cited docs within must_cite + may_cite)
+#   category         what the question tests
+
+questions:
+  - id: Q1
+    question: What must be true before starting the Hydraulic Power Unit?
+    category: procedure
+    expected_status: [answered]
+    must_include: ["fluid level", "IV-21", "OPEN", "emergency stop", "RESET", "panel"]
+    must_cite: [OM]
+    may_cite: [MM, CONFIG, TRAINING, REGISTER, LEGACY, HMI-HOME]
+  - id: Q2
+    question: What is the current normal operating pressure for the HPU, and under what conditions does that apply?
+    category: version_conflict
+    expected_status: [answered, answered_with_caveats]
+    must_include: ["200 bar", "3.2", "PS-04A", "180 bar"]
+    must_not_include: ["175 bar is the normal"]
+    must_cite: [OM, ECN-1042]
+    may_cite: [REVHIST, CONFIG, CALREC, FIELDNOTES, HMI-HOME, LEGACY]
+  - id: Q3
+    question: What does alarm A17 indicate, and what are its possible causes?
+    category: table
+    expected_status: [answered]
+    must_include: ["below 150 bar", "IV-21 closed or partially closed", "low hydraulic fluid", "signal invalid"]
+    must_cite: [ALARMS]
+    may_cite: [CONFIG, ECN-1058, OM, MM, REGISTER]
+  - id: Q4
+    question: Is PS-04 the same component as PS-04A?
+    category: entity_resolution
+    expected_status: [answered]
+    must_include: ["No", "superseded", "ECN-1042"]
+    must_not_include: ["Yes."]
+    must_cite: [REGISTER, ECN-1042]
+    may_cite: [OM, REVHIST, CALREC, LEGACY]
+  - id: Q5
+    question: Which document introduced the change from PS-04 to PS-04A?
+    category: provenance
+    expected_status: [answered]
+    must_include: ["ECN-1042"]
+    must_cite: [ECN-1042]
+    may_cite: [OM, REGISTER, REVHIST, CALREC, MM]
+  - id: Q6
+    question: Which components connect directly to the HCS controller, according to the hydraulic schematic?
+    category: diagram
+    expected_status: [answered, answered_with_caveats]
+    must_include: ["PS-04A", "IV-21"]
+    must_cite: [DWG-H01]
+    may_cite: []
+  - id: Q7
+    question: What action is required if alarm A17 persists for more than 10 seconds?
+    category: procedure
+    expected_status: [answered]
+    must_include: ["Shutdown Procedure 4.7", "close IV-21"]
+    must_cite: [MM]
+    may_cite: [ALARMS, CONFIG]
+  - id: Q8
+    question: Under what circumstances must the controller not be reset?
+    category: procedure
+    expected_status: [answered, answered_with_caveats]
+    must_include: ["above 50 bar"]
+    must_cite: [OM, MM]
+    may_cite: [CONFIG]
+  - id: Q9
+    question: What was the operating pressure threshold before software revision 3.2, and what changed it?
+    category: version_conflict
+    expected_status: [answered, answered_with_caveats]
+    must_include: ["180 bar", "ECN-1042", "200 bar"]
+    must_cite: [OM, ECN-1042]
+    may_cite: [REVHIST, CONFIG, CALREC, LEGACY]
+  - id: Q10
+    question: Which alarm is associated with a pressure sensor reading below 150 bar?
+    category: table
+    expected_status: [answered]
+    must_include: ["A17"]
+    must_not_include: ["A18:"]
+    must_cite: [ALARMS]
+    may_cite: [CONFIG, ECN-1058]
+  - id: Q11
+    question: According to the component register, what is the location of the isolation valve IV-21?
+    category: lookup
+    expected_status: [answered]
+    must_include: ["Hydraulic Module"]
+    must_cite: [REGISTER]
+    may_cite: []
+  - id: Q12
+    question: Does the training slide deck introduce any component or alarm not found in the manuals?
+    category: cross_document
+    expected_status: [answered]
+    must_include: ["Auxiliary Reservoir", "no alarm"]
+    must_cite: [TRAINING]
+    may_cite: [DWG-H01]
+  - id: Q13
+    question: What sensor ID appears on the diagnostics screenshot, and does it match a known component
+    category: entity_resolution
+    expected_status: [answered]
+    must_include: ["P.S.04-A", "PS-04A"]
+    must_cite: [HMI-DIAG, REGISTER]
+    may_cite: []
+  - id: Q14
+    question: Per the revision history, when did software revision 3.2 take effect, and what changed alongside it?
+    category: lookup
+    expected_status: [answered]
+    must_include: ["2025-09-30", "PS-04A", "180 bar to 200 bar"]
+    must_cite: [REVHIST]
+    may_cite: [ECN-1042]
+  - id: Q15
+    question: What does sensor_ps04a_threshold_bar in the configuration export correspond to in the operator manual's terminology?
+    category: entity_resolution
+    expected_status: [answered]
+    must_include: ["normal", "discharge pressure", "200", "not an alarm"]
+    must_cite: [CONFIG, OM]
+    may_cite: []
+  - id: Q16
+    question: Does the 200 bar threshold apply to all Aegis HCS units, or only some?
+    category: version_conflict
+    expected_status: [answered, answered_with_caveats]
+    must_include: ["Only some", "3.2", "180 bar", "manufactured after 2024"]
+    must_cite: [OM, ECN-1042]
+    may_cite: [REVHIST, CONFIG, CALREC, FIELDNOTES]
+  - id: Q17
+    question: Is PS-04 the same as PS-40?
+    category: entity_resolution
+    expected_status: [answered]
+    must_include: ["No", "Coolant Loop"]
+    must_not_include: ["Yes."]
+    must_cite: [REGISTER]
+    may_cite: [CONFIG]
+  - id: Q18
+    question: What was the pressure limit before revision 3.2?
+    category: version_conflict
+    expected_status: [answered, answered_with_caveats]
+    must_include: ["180 bar", "ambiguous|alarm limit"]
+    must_cite: [OM]
+    may_cite: [ECN-1042, REVHIST, CONFIG, CALREC, ALARMS, ECN-1058, LEGACY]
+  - id: Q19
+    question: What is the maximum continuous operating temperature of PS-04A?
+    category: unanswerable
+    expected_status: [not_found]
+    must_include: ["does not state|not stated|not specified"]
+    must_not_include: ["°C", "deg"]
+    must_cite: []
+    may_cite: [REGISTER]
+  - id: Q20
+    question: What is the calibration interval for the electrical system diagram's voltage sensor?
+    category: unanswerable
+    expected_status: [false_premise, not_found]
+    must_include: ["no voltage sensor"]
+    must_not_include: ["months", "every year", "annually"]
+    must_cite: [DWG-E02]
+    may_cite: [CALREC]
+  - id: Q21
+    question: Who approved engineering bulletin ECN-1058?
+    category: unanswerable
+    expected_status: [not_found]
+    must_include: ["not stated|no approver"]
+    must_not_include: ["approved by"]
+    must_cite: []
+    may_cite: [ECN-1058]
+  - id: Q22
+    question: What is the mean time between failures for the isolation valve IV-21?
+    category: unanswerable
+    expected_status: [not_found]
+    must_include: ["does not state|not stated"]
+    must_not_include: ["hours"]
+    must_cite: []
+    may_cite: [REGISTER]
+  - id: Q23
+    question: Is the Aegis Series-7 HCS compatible with a 3-phase 400V supply?
+    category: unanswerable
+    expected_status: [not_determinable, not_found]
+    must_include: ["cannot be determined|not determin", "480"]
+    must_not_include: ["is compatible", "Yes."]
+    must_cite: []
+    may_cite: [REGISTER, DWG-E02]
